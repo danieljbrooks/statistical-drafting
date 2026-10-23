@@ -17639,7 +17639,7 @@ id,expansion,name,rarity,color_identity,mana_value,types,is_booster
 92293,DSK,Twitching Doll,rare,G,2,Artifact Creature - Spider Toy,True
 92213,DSK,Cursed Recording,rare,R,4,Artifact,True
 92076,DSK,Hardened Escort,common,W,3,Creature - Human Soldier,True
-92130,DSK,Marina Vendrell's Grimoire,rare,U,6,Legendary Artifact,True
+92130,DSK,Marina Vendrell's Grimoire,rare,U,6,Legendary Artifact - Book,True
 92292,DSK,Threats Around Every Corner,uncommon,G,4,Enchantment,True
 92279,DSK,Manifest Dread,common,G,2,Sorcery,True
 92318,DSK,"Niko, Light of Hope",mythic,UW,4,Legendary Creature - Human Wizard,True
@@ -17903,7 +17903,7 @@ id,expansion,name,rarity,color_identity,mana_value,types,is_booster
 94780,DSK,Unidentified Hovership,rare,W,3,Artifact - Vehicle,False
 94781,DSK,Unwanted Remake,uncommon,W,1,Instant,False
 94782,DSK,Entity Tracker,rare,U,3,Creature - Human Scout,False
-94783,DSK,Marina Vendrell's Grimoire,rare,U,6,Legendary Artifact,False
+94783,DSK,Marina Vendrell's Grimoire,rare,U,6,Legendary Artifact - Book,False
 94784,DSK,Come Back Wrong,rare,B,3,Sorcery,False
 94785,DSK,Demonic Counsel,rare,B,2,Sorcery,False
 94786,DSK,Meathook Massacre II,mythic,B,4,Legendary Enchantment,False
@@ -26321,3 +26321,588 @@ id,expansion,name,rarity,color_identity,mana_value,types,is_booster
 107996,HOC,Minas Tirith Garrison,rare,U,4,Creature - Human Soldier,False
 107491,HOC,A-The One Ring,mythic,,4,Legendary Artifact,False
 107490,HOC,A-Orcish Bowmasters,mythic,B,2,Creature - Orc Archer,False
+91321,TLTC,Elf Warrior,token,,0,Creature - Elf Warrior,False
+103901,TLTC,The Monarch,token,,0,,False
+91319,TLTC,Human Knight,token,,0,Creature - Human Knight,False
+106219,DSK,"A-Kona, Rescue Beastie",rare,G,5,Legendary Creature - Beast Survivor,False
+106220,DSK,"A-Kona, Rescue Beastie",rare,G,5,Legendary Creature - Beast Survivor,False
+103847,LTC,Isolated Chapel,rare,BW,0,Land,False
+103794,LTC,Anguished Unmaking,rare,BW,3,Instant,False
+103786,LTC,Rampant Growth,common,G,2,Sorcery,False
+103612,LTC,"Aragorn, King of Gondor",mythic,RUW,4,Legendary Creature - Human Noble,False
+103611,LTC,"Sauron, Lord of the Rings",mythic,BRU,8,Legendary Creature - Avatar Horror,False
+103707,LTC,Swords to Plowshares,uncommon,W,1,Instant,False
+103810,LTC,Lightning Greaves,uncommon,,2,Artifact - Equipment,False
+103619,LTC,The Gaffer,rare,W,3,Legendary Creature - Halfling Peasant,False
+103863,LTC,Sulfurous Springs,rare,BR,0,Land,False
+103614,LTC,"Sam, Loyal Attendant",mythic,GW,3,Legendary Creature - Halfling Peasant,False
+103770,LTC,Elvish Warmaster,rare,G,2,Creature - Elf Warrior,False
+103791,LTC,Tireless Provisioner,uncommon,G,3,Creature - Elf Scout,False
+103766,LTC,Elvish Archdruid,rare,G,3,Creature - Elf Druid,False
+103740,LTC,Blasphemous Act,rare,R,9,Sorcery,False
+103609,LTC,"Frodo, Adventurous Hobbit",mythic,BW,2,Legendary Creature - Halfling Scout,False
+103865,LTC,Sunpetal Grove,rare,GW,0,Land,False
+103844,LTC,Glacial Fortress,rare,UW,0,Land,False
+103729,LTC,Feed the Swarm,common,B,2,Sorcery,False
+103775,LTC,Gilded Goose,rare,G,1,Creature - Bird,False
+103830,LTC,Command Tower,common,,0,Land,False
+103735,LTC,Reanimate,rare,B,1,Sorcery,False
+103764,LTC,Birds of Paradise,rare,G,1,Creature - Bird,False
+103686,LTC,Relic of Sauron,rare,BRU,4,Artifact,False
+103802,LTC,Arcane Signet,common,,2,Artifact,False
+103804,LTC,Chromatic Lantern,rare,,3,Artifact,False
+103785,LTC,Prosperous Innkeeper,uncommon,G,2,Creature - Halfling Citizen,False
+103862,LTC,Sulfur Falls,rare,RU,0,Land,False
+103834,LTC,Drowned Catacomb,rare,BU,0,Land,False
+103846,LTC,Hinterland Harbor,rare,GU,0,Land,False
+103833,LTC,Dragonskull Summit,rare,BR,0,Land,False
+103615,LTC,"Saruman, the White Hand",mythic,BRU,4,Legendary Creature - Avatar Wizard,False
+103875,LTC,Woodland Cemetery,rare,BG,0,Land,False
+103704,LTC,Path to Exile,uncommon,W,1,Instant,False
+103879,LTC,Legolas's Quick Reflexes,rare,G,1,Instant,False
+103642,LTC,"Arwen, Weaver of Hope",rare,G,3,Legendary Creature - Elf Noble,False
+103826,LTC,Brushland,rare,GW,0,Land,False
+103738,LTC,Toxic Deluge,rare,B,3,Sorcery,False
+103829,LTC,Clifftop Retreat,rare,RW,0,Land,False
+103663,LTC,Forth Eorlingas!,rare,RW,2,Sorcery,False
+103871,LTC,Underground River,rare,BU,0,Land,False
+103825,LTC,Battlefield Forge,rare,RW,0,Land,False
+103734,LTC,Night's Whisper,common,B,2,Sorcery,False
+103778,LTC,Heroic Intervention,rare,G,2,Instant,False
+90279,LTC,Reflecting Pool,mythic,,0,Land,False
+77780,CMR,Emberwilde Captain,rare,R,4,Creature - Djinn Pirate,True
+77673,CMR,Fall from Favor,common,U,3,Enchantment - Aura,True
+77825,CMR,Court of Bounty,rare,G,4,Enchantment,True
+106223,TCMR,The Monarch,token,,0,,False
+106980,CN2,Palace Jailer,uncommon,W,4,Creature - Human Soldier,True
+102870,WOC,Court of Garenbrig,rare,G,3,Enchantment,False
+106262,FRA,Precise Redaction,uncommon,U,2,Instant,True
+106261,FRA,Plan for All Outcomes,uncommon,U,4,Enchantment,True
+106363,FRA,Denzilore Fatehold,mythic,UW,4,Legendary Creature - Elder Sphinx,True
+106493,FRA,"Koth, the Geomancer",uncommon,R,3,Legendary Creature - Human Warrior,True
+106276,FRA,Apex Witchstalker,common,B,6,Creature - Wolf,True
+106349,FRA,Something Worth Saving,common,G,2,Instant,True
+106444,FRA,Koth of the Homestead,uncommon,W,3,Legendary Creature - Human Citizen,True
+106446,FRA,"Lyra, Archangel of Dawn",rare,W,3,Legendary Creature - Angel Knight,True
+106285,FRA,Last Gasp,common,B,2,Instant,True
+106311,FRA,Eardrum Rattler,common,R,2,Creature - Human Bard,True
+106390,FRA,Stingerquill Charm,uncommon,BR,2,Instant,True
+106253,FRA,Diviner of Victory,rare,U,1,Creature - Dwarf Wizard,True
+106379,FRA,Mind Meanderer,uncommon,GU,6,Creature - Bird Fish Illusion,True
+106503,FRA,"Fblthp, Knows the Way",uncommon,G,2,Legendary Creature - Homunculus Scout,True
+106270,FRA,"The Theorist, Jace Beleren",mythic,U,4,Legendary Planeswalker - Jace,True
+106273,FRA,Unsummon,common,U,1,Instant,True
+106403,FRA,Vigorbloom Vanguard,uncommon,GW,2,Creature - Troll Druid,True
+106487,FRA,Ajani Unrelenting,mythic,R,6,Legendary Planeswalker - Ajani,True
+106441,FRA,"Danitha, Sword of Hope",uncommon,W,3,Legendary Creature - Human Knight,True
+106478,FRA,"Mabel, Bitter Recluse",uncommon,B,1,Legendary Creature - Mouse Warlock,True
+106319,FRA,Master of Barbs,rare,R,2,Creature - Lizard Bard,True
+106244,FRA,Repurposed Enforcer,rare,W,2,Creature - Human Soldier,True
+106360,FRA,Charge the Sanctum,common,RW,3,Instant,True
+106286,FRA,Lich's Relic,rare,B,1,Artifact - Equipment,True
+106449,FRA,"Teyo, Lightshield Expert",uncommon,W,2,Legendary Creature - Human Cleric,True
+106488,FRA,"Arni, Renowned Champion",uncommon,R,4,Legendary Creature - Human Berserker,True
+106458,FRA,"Fblthp, Impossibly Lost",uncommon,U,2,Legendary Creature - Homunculus,True
+106548,FRA,Forest,basic,G,0,Basic Land - Forest,True
+106307,FRA,Command the Stage,uncommon,R,3,Sorcery,True
+106251,FRA,Cruel Calculations,rare,U,3,Sorcery,True
+106327,FRA,Tether Technician,common,R,5,Creature - Minotaur Artificer,True
+106296,FRA,Solve for Disappointment,common,B,2,Sorcery,True
+106328,FRA,Violent Echoes,uncommon,R,4,Instant,True
+106500,FRA,Way of the Warlord,uncommon,R,3,Legendary Enchantment,True
+106255,FRA,Divining Duelist,common,U,3,Creature - Merfolk Wizard,True
+106342,FRA,Hungering Puppetbeast,rare,G,5,Artifact Creature - Beast Construct,True
+106281,FRA,Dark Matter Manipulator,rare,B,1,Creature - Human Warlock,True
+106267,FRA,Sphinx of False Conclusions,rare,U,4,Creature - Sphinx Illusion,True
+106241,FRA,Predictive Preparations,common,W,2,Sorcery,True
+106477,FRA,"Loot, the Anomaly",uncommon,B,3,Legendary Creature - Beast Horror,True
+106416,FRA,Keeper of the Quiet Hour,common,,3,Artifact Creature - Chimera,True
+106508,FRA,"Marwyn, the Preserver",uncommon,G,2,Legendary Creature - Elf Druid,True
+106292,FRA,Rise of the Deathbringer,rare,B,5,Instant,True
+106279,FRA,Break Under Pressure,uncommon,B,3,Instant,True
+106240,FRA,Memory Trap,common,W,3,Enchantment,True
+106246,FRA,Shatterwing Pegasus,common,W,3,Creature - Pegasus,True
+106439,FRA,Vigorbloom Annex,common,GW,0,Land,True
+106429,FRA,Meticulous Commons,common,BW,0,Land,True
+106359,FRA,Bloombrute,uncommon,GW,4,Creature - Plant Elemental,True
+106515,FRA,"Edgar, Ancient Bloodlord",uncommon,BW,2,Legendary Creature - Vampire Noble,True
+106522,FRA,"Vraska, Soul of Stone",rare,RUW,3,Legendary Creature - Gorgon Wizard,True
+106389,FRA,Solitary Cell,rare,RW,2,Artifact,True
+106242,FRA,Prophesied End,uncommon,W,2,Instant,True
+106318,FRA,Identity Echo,rare,R,3,Enchantment,True
+106387,FRA,Recursive Recruitment,uncommon,BU,4,Sorcery,True
+106252,FRA,Cryotheory Adept,common,U,2,Creature - Human Wizard,True
+106463,FRA,"Proft, Consulting Detective",uncommon,U,2,Legendary Creature - Human Detective,True
+106421,FRA,Deserted Beach,rare,UW,0,Land,True
+106341,FRA,Hexhaven Invigorator,mythic,G,4,Creature - Chimera Horror,True
+106415,FRA,Eye of Jace,uncommon,,1,Artifact,True
+106323,FRA,Pyre Rhymer,rare,R,3,Creature - Elemental Sorcerer,True
+106516,FRA,"Hapatra, the Desert Fang",uncommon,BG,5,Legendary Creature - Human Cleric,True
+106412,FRA,Archive Arbiter,uncommon,,6,Artifact Creature - Sphinx,True
+106471,FRA,"Yuriko, Hope from the Shadows",uncommon,U,1,Legendary Creature - Human Ninja,True
+106358,FRA,Blessed Ghoul,common,BW,1,Creature - Zombie Cleric,True
+106257,FRA,Infinite Coursework,common,U,3,Enchantment - Aura,True
+106380,FRA,Null Summoner,rare,BU,4,Creature - Human Warlock,True
+106401,FRA,Uldaros Theorix,mythic,BU,6,Legendary Creature - Elder Sphinx,True
+106409,FRA,Woodwork Prodigy,uncommon,GR,3,Creature - Cat Druid,True
+106447,FRA,"Rescue Girl, First Responder",uncommon,W,3,Legendary Creature - Human Cleric,True
+106374,FRA,Ingris Stingerquill,mythic,BR,3,Legendary Creature - Elder Sphinx,True
+106344,FRA,Inspired Tethermage,common,G,3,Creature - Elf Warrior,True
+106243,FRA,Refute Destiny,uncommon,W,2,Sorcery,True
+106528,FRA,Island,basic,U,0,Basic Land - Island,True
+106520,FRA,"Saheeli, Jewel of Avishkar",uncommon,RU,4,Legendary Creature - Human Artificer,True
+106233,FRA,Generous Revival,uncommon,W,3,Sorcery,True
+106345,FRA,Omnipresence,mythic,G,8,Enchantment,True
+106272,FRA,Undulating Witness,common,U,5,Creature - Serpent,True
+106308,FRA,Craterclaw Colossus,mythic,R,7,Artifact Creature - Beast Construct,True
+106247,FRA,Surgical Precision,common,W,2,Sorcery,True
+106443,FRA,Gideon's Memorial,rare,W,2,Legendary Artifact,True
+106367,FRA,Entrust the Spark,rare,GU,5,Sorcery,True
+106481,FRA,"Teyo, Diamondblade Mage",uncommon,B,4,Legendary Creature - Human Warlock,True
+106435,FRA,Stingerquill Annex,common,BR,0,Land,True
+106523,FRA,"Vraska, the Cutting Glare",rare,BG,3,Legendary Creature - Gorgon Assassin,True
+106294,FRA,Screeching Soulbreaker,common,B,3,Creature - Siren Bard,True
+106490,FRA,"Gallia, the Merrymaker",uncommon,R,2,Legendary Creature - Satyr,True
+106502,FRA,"Edgar, Moonlit Sovereign",uncommon,G,5,Legendary Creature - Werewolf Noble,True
+106337,FRA,Gardenize,rare,G,3,Enchantment,True
+106315,FRA,Hallway Heckler,common,BR,3,Creature - Elemental Sorcerer,True
+106260,FRA,Perfected Theory,uncommon,U,1,Instant,True
+106405,FRA,Vindictive Triumph,rare,BW,3,Instant,True
+106513,FRA,Way of the Wildspeaker,uncommon,G,5,Legendary Enchantment,True
+106381,FRA,Paradox Shaper,uncommon,BU,2,Creature - Octopus Wizard,True
+106501,FRA,"Winter, Team Player",uncommon,R,5,Legendary Creature - Human Warrior,True
+106329,FRA,Wrath of the Bloodmane,common,R,3,Instant,True
+106302,FRA,Ajani's Anguish,rare,R,1,Enchantment,True
+106288,FRA,Overwrite the Multiverse,mythic,B,6,Sorcery,True
+106361,FRA,Clash of Elements,uncommon,RU,3,Instant,True
+106229,FRA,Campus Crier,common,W,2,Creature - Human Advisor,True
+106320,FRA,No Admittance,common,R,2,Sorcery,True
+106231,FRA,Fateshaper Aspirant,common,W,5,Creature - Rhino Cleric,True
+106525,FRA,"Traxos, Scourge Eternal",uncommon,,4,Legendary Artifact Creature - Dragon Construct,True
+106295,FRA,Silence the Echo,common,B,2,Sorcery,True
+106485,FRA,"Winter, Tormented Loner",uncommon,B,3,Legendary Creature - Human Warlock,True
+106413,FRA,"Codie, Ravenous Codex",rare,BGRUW,3,Legendary Artifact Creature - Book Construct,True
+106428,FRA,Konstrari Annex,common,GR,0,Land,True
+106532,FRA,Mountain,basic,R,0,Basic Land - Mountain,True
+106526,FRA,Plains,basic,W,0,Basic Land - Plains,True
+106305,FRA,Blazing Crescendo,common,R,2,Instant,True
+106518,FRA,Kiora of Salt and Sand,uncommon,GU,3,Legendary Creature - Merfolk Noble,True
+106497,FRA,"Tetsuko Umezawa, Pursuer",uncommon,R,4,Legendary Creature - Human Mercenary,True
+106394,FRA,Tam's Resistance,common,GU,2,Sorcery,True
+106347,FRA,Restore with Empathy,uncommon,G,3,Instant,True
+106384,FRA,Proctor of Potential,rare,UW,2,Creature - Human Cleric,True
+106306,FRA,Chandra's Emberling,common,R,3,Creature - Gremlin Elemental,True
+106397,FRA,Theorix Metamage,common,BU,3,Creature - Shade Wizard,True
+106494,FRA,"Marwyn, the Clearcutter",uncommon,R,1,Legendary Creature - Elf Warrior,True
+106433,FRA,Room of Refuge,common,,0,Land,True
+106453,FRA,Way of the Mentor,uncommon,W,3,Legendary Enchantment,True
+106356,FRA,Aerid Konstrari,mythic,GR,4,Legendary Creature - Elder Sphinx,True
+106450,FRA,"Thalia, the Survivor",uncommon,W,4,Legendary Creature - Human Soldier,True
+106298,FRA,Theoretical Necromancer,common,B,3,Creature - Vampire Warlock,True
+106466,FRA,"Tetsuko Umezawa, Fugitive",uncommon,U,2,Legendary Creature - Human Rogue,True
+106310,FRA,Draconic Visitor,rare,R,5,Creature - Dragon,True
+106269,FRA,Surveillance Phantasm,common,U,2,Creature - Bird Illusion,True
+106511,FRA,"Titanbones, Towering Heart",uncommon,G,4,Legendary Creature - Skeleton Druid,True
+106530,FRA,Swamp,basic,B,0,Basic Land - Swamp,True
+106396,FRA,Theorix Charm,uncommon,BU,2,Instant,True
+106452,FRA,Way of the Healer,uncommon,W,4,Legendary Enchantment,True
+106469,FRA,Way of the Mind Sculptor,uncommon,U,5,Legendary Enchantment,True
+106376,FRA,Konstrari Improviser,common,GR,2,Creature - Human Artificer,True
+106331,FRA,Bestial Incursion,common,G,4,Sorcery,True
+106362,FRA,Craftwork Crusher,uncommon,GR,7,Artifact Creature - Boar Construct,True
+106258,FRA,Jace's Machinations,rare,U,3,Instant,True
+106393,FRA,Stinging Vitriol,rare,BR,2,Sorcery,True
+106351,FRA,Tarmogoyf,mythic,G,2,Creature - Lhurgoyf,True
+106325,FRA,Skilled Battlecarver,common,R,2,Creature - Human Warrior,True
+106383,FRA,Primal Witchstalker,uncommon,BG,3,Creature - Wolf,True
+106234,FRA,Germinate Recruits,rare,W,3,Instant,True
+106407,FRA,Whiplash Wordsmith,common,BR,4,Creature - Vampire Sorcerer,True
+106496,FRA,"Samut, Hazoret's Champion",rare,R,2,Legendary Creature - Human Warrior Cleric,True
+106484,FRA,Way of the Necromancer,uncommon,B,2,Legendary Enchantment,True
+106335,FRA,Compel Brutality,common,G,2,Instant,True
+106510,FRA,"Ruric Thar, Magecrusher",uncommon,G,7,Legendary Creature - Ogre Warrior,True
+106274,FRA,Variable Chaser,rare,U,3,Creature - Human Wizard,True
+106442,FRA,Ghalta the Immovable,uncommon,W,9,Legendary Creature - Elder Dinosaur,True
+106457,FRA,"Chandra, Chill of Compliance",mythic,U,3,Legendary Planeswalker - Chandra,True
+106232,FRA,Flickering Hound,rare,W,4,Creature - Dog,True
+106277,FRA,Bloodline Recollector,mythic,B,2,Creature - Vampire Warlock,True
+106248,FRA,Unflinching Hortimancer,common,W,2,Creature - Human Cleric,True
+106476,FRA,Liliana the Repentant,rare,B,2,Legendary Creature - Human Warlock,True
+106482,FRA,"Tinybones, Pocket Nuisance",uncommon,B,3,Legendary Creature - Skeleton Rogue,True
+106357,FRA,Avatar of Burgeoning Echoes,mythic,GU,2,Creature - Avatar,True
+106352,FRA,Tethermage's Advantage,common,G,1,Instant,True
+106437,FRA,Theorix Annex,common,BU,0,Land,True
+106462,FRA,"Lyra, Tolarian Archangel",rare,U,3,Legendary Creature - Angel Wizard,True
+106391,FRA,Stingerquill Voxmancer,uncommon,BR,1,Creature - Goblin Sorcerer,True
+106514,FRA,"Yoshimaru, Scrappy Stray",uncommon,G,2,Legendary Creature - Dog,True
+106420,FRA,Dedicated Commons,common,RW,0,Land,True
+106432,FRA,Roiling Canopy,rare,G,0,Land,True
+106491,FRA,"Jiang Yanggu, Alone",uncommon,R,5,Legendary Creature - Human Berserker,True
+106353,FRA,Verdant Kraken,rare,G,7,Creature - Plant Kraken,True
+106264,FRA,Seasoned Cryomancer,mythic,U,3,Creature - Human Wizard,True
+106373,FRA,Grim Repriser,uncommon,BR,2,Creature - Zombie Bard,True
+106330,FRA,Arcane Amphisbaena,common,G,2,Creature - Snake,True
+106414,FRA,The Echoverse Fulcrum,mythic,,2,Legendary Artifact,True
+106473,FRA,"Gallia, Tragic Host",uncommon,B,2,Legendary Creature - Zombie Satyr,True
+106293,FRA,Sanctum Lurker,rare,B,3,Creature - Horror,True
+106492,FRA,Kiora of Fire and Ashes,uncommon,R,6,Legendary Creature - Merfolk Noble,True
+106445,FRA,Liliana the Faultless,rare,W,1,Legendary Creature - Human Cleric,True
+106418,FRA,Medic's Kitesail,common,,2,Artifact - Equipment,True
+106355,FRA,Wrecking Gecko,common,G,5,Artifact Creature - Lizard Construct,True
+106312,FRA,Essence Burn,uncommon,R,2,Instant,True
+106364,FRA,Desperate Futurescribe,uncommon,UW,4,Creature - Kor Scout,True
+106236,FRA,Guiding Hydra,rare,W,1,Creature - Hydra Horror,True
+106504,FRA,"Garruk, Curse Breaker",mythic,G,5,Legendary Planeswalker - Garruk,True
+106427,FRA,Innovative Commons,common,RU,0,Land,True
+106287,FRA,Multiply by Zero,uncommon,B,2,Instant,True
+106354,FRA,Vinelasher Adept,common,G,6,Creature - Rhino Soldier,True
+106468,FRA,Way of the Cryomancer,uncommon,U,3,Legendary Enchantment,True
+106489,FRA,"Chandra, Torch of Defiance",mythic,R,4,Legendary Planeswalker - Chandra,True
+106227,FRA,Blossom-Blessed Angel,common,GW,4,Creature - Angel Cleric,True
+106283,FRA,Extended Absence,common,B,4,Instant,True
+106265,FRA,Semester Foreseer,common,UW,4,Creature - Human Wizard,True
+106479,FRA,"Massacre Girl, Most Wanted",uncommon,B,5,Legendary Creature - Human Assassin,True
+106434,FRA,Shipwreck Marsh,rare,BU,0,Land,True
+106499,FRA,Way of the Pyromancer,uncommon,R,2,Legendary Enchantment,True
+106423,FRA,Formidable Commons,common,BG,0,Land,True
+106338,FRA,Greenhouse Propagator,common,G,3,Creature - Cat Druid,True
+106495,FRA,"Pia, Determined Rebuilder",uncommon,R,3,Legendary Creature - Human Artificer,True
+106425,FRA,Haunted Ridge,rare,BR,0,Land,True
+106406,FRA,Warrior's Blades,uncommon,RW,4,Artifact - Equipment,True
+106372,FRA,Frostbite Pyromental,rare,RU,3,Creature - Elemental,True
+106256,FRA,Icy Reception,common,U,2,Instant,True
+106436,FRA,Theorist's Sanctum,rare,U,0,Land - Island,True
+106225,FRA,"Emrakul, the Exigent Doom",mythic,,10,Legendary Creature - Eldrazi,True
+106419,FRA,Murmuring Volume,common,,3,Artifact - Book,True
+106289,FRA,Rampart Hunter,common,B,4,Creature - Horror,True
+106472,FRA,"Danitha, Spear of Agony",uncommon,B,3,Legendary Creature - Human Knight,True
+106378,FRA,Kwia Vigorbloom,mythic,GW,6,Legendary Creature - Elder Sphinx,True
+106483,FRA,Way of the Deathbringer,uncommon,B,3,Legendary Enchantment,True
+106411,FRA,Afterthought Sentry,common,,2,Artifact Creature - Gargoyle,True
+106309,FRA,Curse-Marred Demon,rare,R,4,Creature - Demon,True
+106313,FRA,Face Yourself,rare,R,7,Sorcery,True
+106486,FRA,"Yargle, Glutton of Urborg",uncommon,B,5,Legendary Creature - Frog Spirit,True
+106369,FRA,Fatehold Chronologist,common,UW,2,Creature - Bird Wizard,True
+106438,FRA,Transformative Commons,common,GU,0,Land,True
+106314,FRA,Fulminous Forte,uncommon,R,3,Instant,True
+106440,FRA,Ajani Resolute,mythic,W,2,Legendary Planeswalker - Ajani,True
+106454,FRA,"Yoshimaru, Beloved Companion",uncommon,W,3,Legendary Creature - Dog,True
+106464,FRA,"Ruric Thar, Biomagus",uncommon,U,6,Legendary Creature - Ogre Crab Wizard,True
+106226,FRA,Academic Ascent,common,W,2,Instant,True
+106238,FRA,Kindred Judgment,rare,W,7,Sorcery,True
+106524,FRA,"Karn, Argent Defender",rare,,2,Legendary Artifact Creature - Golem,True
+106250,FRA,Countersculpt,uncommon,U,2,Instant,True
+106365,FRA,Emergency Phytomedic,common,GW,1,Creature - Dryad Cleric,True
+106461,FRA,"Jace, Reality Sculptor",rare,U,5,Legendary Planeswalker - Jace,True
+106422,FRA,Fatehold Annex,common,UW,0,Land,True
+106512,FRA,Way of the Paradox,uncommon,G,3,Legendary Enchantment,True
+106430,FRA,Overgrown Farmland,rare,GW,0,Land,True
+106474,FRA,"Garruk, Veiled Butcher",mythic,B,5,Legendary Planeswalker - Garruk,True
+106517,FRA,"Karn, Gilded Guardian",rare,BGRUW,5,Legendary Artifact Creature - Golem,True
+106333,FRA,Carnivorous Cultivator,rare,G,2,Creature - Elf Warlock,True
+106245,FRA,Return to the Light Realms,mythic,W,9,Sorcery,True
+106271,FRA,Theorist's Proxy,rare,U,2,Creature - Illusion,True
+106402,FRA,Vigorbloom Charm,uncommon,GW,2,Instant,True
+106505,FRA,Ghalta the Unstoppable,uncommon,G,9,Legendary Creature - Elder Dinosaur,True
+106321,FRA,Pompous Battlemage,rare,R,1,Creature - Goblin Sorcerer,True
+106304,FRA,Awaken the Inferno,common,R,5,Sorcery,True
+106417,FRA,Living Library,common,,2,Artifact Creature - Book Illusion,True
+106395,FRA,Tenured Tethermage,rare,GR,3,Creature - Human Artificer,True
+106284,FRA,Extrapolate the Impossible,rare,B,2,Sorcery,True
+106521,FRA,"Tam, the Possibility",rare,BGRUW,3,Legendary Creature - Gorgon Wizard,True
+106290,FRA,Rank Rat,common,B,2,Creature - Zombie Rat,True
+106317,FRA,Heartstring Puller,common,R,4,Creature - Elf Sorcerer,True
+106336,FRA,Flourishing Grapple,uncommon,G,1,Instant,True
+106465,FRA,"Samut, Tyrant of Naktamun",rare,U,2,Legendary Creature - Human Wizard,True
+106509,FRA,"Pia, Aether Ascetic",uncommon,G,3,Legendary Creature - Human Druid,True
+106346,FRA,Puppet Crafting,rare,G,2,Enchantment - Aura,True
+106456,FRA,"Arni, Humble Scribe",uncommon,U,3,Legendary Creature - Human Wizard,True
+106400,FRA,Twisted Fates,uncommon,BW,5,Sorcery,True
+106507,FRA,"Loot, the Nexus",uncommon,G,3,Legendary Creature - Beast Noble,True
+106388,FRA,Solarium Sentry,rare,GW,2,Creature - Cat Soldier,True
+106426,FRA,Hexhaven Dueling Arena,uncommon,,0,Land,True
+106519,FRA,"Mabel, Valley Hero",uncommon,RW,3,Legendary Creature - Mouse Soldier,True
+106480,FRA,"Proft, Sinister Mastermind",uncommon,B,3,Legendary Creature - Human Rogue,True
+106431,FRA,Rockfall Vale,rare,GR,0,Land,True
+106299,FRA,Void Extrapolator,common,BU,2,Creature - Aetherborn Warlock,True
+106506,FRA,"Jiang Yanggu, Never Alone",uncommon,G,4,Legendary Creature - Human Druid,True
+106268,FRA,Sphinx's Approach,common,U,3,Instant,True
+106235,FRA,Graft Surgeon,common,W,3,Creature - Human Cleric,True
+106326,FRA,Stingcaster Mage,mythic,R,2,Creature - Human Wizard,True
+106470,FRA,"Yargle, Goliath of Otaria",uncommon,U,5,Legendary Creature - Frog Spirit,True
+106332,FRA,Budding Insurgent,common,G,3,Creature - Dryad Scout,True
+106230,FRA,Enlightened Confidant,mythic,W,2,Creature - Kor Cleric,True
+106459,FRA,Geist of Saint Thalia,uncommon,U,2,Legendary Creature - Spirit Cleric,True
+106448,FRA,"Saheeli, Consul of Oversight",uncommon,W,5,Legendary Creature - Human Advisor,True
+106399,FRA,Twinned Vision,common,RU,2,Instant,True
+106460,FRA,"Hapatra, the Desert Frost",uncommon,U,4,Legendary Creature - Human Wizard,True
+106385,FRA,Prudent Fateseer,uncommon,UW,3,Creature - Dwarf Wizard,True
+106259,FRA,Mindseeker Oculus,common,U,3,Creature - Homunculus,True
+106339,FRA,Heartwood Crafter,uncommon,GR,1,Creature - Elf Artificer,True
+106237,FRA,Hexhaven Battalion,common,W,6,Sorcery,True
+106291,FRA,Rewrite Regrets,uncommon,B,4,Sorcery,True
+106475,FRA,Gideon the Oathless,rare,B,3,Legendary Creature - Human Mercenary,True
+106301,FRA,Vraska's Final Mercy,rare,B,2,Sorcery,True
+106375,FRA,Konstrari Charm,uncommon,GR,2,Instant,True
+106348,FRA,Simulacrum Shaper,rare,G,3,Creature - Elf Druid,True
+106280,FRA,Cast Away Doubt,common,B,3,Sorcery,True
+106424,FRA,Hall of Echoes,rare,,0,Land,True
+106263,FRA,Protege's Awakening,common,U,4,Sorcery,True
+106368,FRA,Fatehold Charm,uncommon,UW,2,Instant,True
+106343,FRA,Hunter's Axe,uncommon,G,1,Artifact - Equipment,True
+106282,FRA,Darklight Phoenix,mythic,B,4,Creature - Phoenix,True
+106350,FRA,Sureshot Sower,common,G,2,Creature - Human Archer,True
+106239,FRA,Loyal Tutor,rare,W,1,Instant,True
+106297,FRA,Terminal Criticism,uncommon,B,2,Instant,True
+106455,FRA,"Yuriko, Blade of the Mighty",uncommon,W,4,Legendary Creature - Human Samurai,True
+106371,FRA,Ferocity of the Hunt,common,BG,2,Enchantment - Aura,True
+106467,FRA,"Traxos, Academy Guardian",uncommon,U,4,Legendary Artifact Creature - Dragon Construct,True
+106571,SPG,Consider,common,U,1,Instant,True
+106573,SPG,Mind Twist,rare,B,1,Sorcery,True
+106569,SPG,Consign to Memory,uncommon,U,1,Instant,True
+106567,SPG,Austere Command,rare,W,6,Sorcery,True
+106568,SPG,Flesh Duplicate,rare,U,2,Creature - Shapeshifter Rebel,True
+106566,SPG,Eye of Ugin,mythic,,0,Legendary Land,True
+106572,SPG,Necrodominance,mythic,B,3,Legendary Enchantment,True
+106574,SPG,Splinter Twin,rare,R,4,Enchantment - Aura,True
+106570,SPG,Sublime Epiphany,rare,U,6,Instant,True
+106249,FRA,Your Fate Ends Here,uncommon,W,3,Instant,True
+106303,FRA,Artifist Acumen,common,R,1,Sorcery,True
+106451,FRA,"Tomik, Orzhov Lawmage",uncommon,W,2,Legendary Creature - Human Advisor,True
+106534,FRA,Forest,basic,G,0,Basic Land - Forest,True
+106498,FRA,"Tomik, Izzet Sparkmage",uncommon,R,2,Legendary Creature - Human Wizard,True
+106575,SPG,Root Maze,mythic,G,1,Enchantment,True
+106560,TFRA,Mowu,token,,0,Legendary Creature - Dog,False
+106561,TFRA,Heartwood,token,GR,0,Artifact - Heartwood,False
+106562,TFRA,Lotus,token,,0,Artifact,False
+106563,TFRA,Sculpture Treasure,token,,0,Artifact Creature - Sculpture Treasure,False
+106564,TFRA,Thopter,token,,0,Artifact Creature - Thopter,False
+106565,TFRA,Treasure,token,,0,Artifact - Treasure,False
+106551,TFRA,Cadet,token,,0,Creature - Wizard Soldier,False
+106552,TFRA,Ajani's Pridemate,token,,0,Creature - Cat Soldier,False
+106553,TFRA,Angel,token,,0,Creature - Angel,False
+106554,TFRA,Illusion,token,,0,Creature - Illusion,False
+106555,TFRA,Jace,token,,0,Planeswalker - Jace,False
+106556,TFRA,Leviathan,token,,0,Creature - Leviathan,False
+106557,TFRA,Dragon,token,,0,Creature - Dragon,False
+106558,TFRA,Beast,token,,0,Creature - Beast,False
+106559,TFRA,Forest Tentacle,token,G,0,Land Creature - Forest Tentacle,False
+106541,FRA,Island,basic,U,0,Basic Land - Island,True
+106544,FRA,Swamp,basic,B,0,Basic Land - Swamp,True
+106545,FRA,Mountain,basic,R,0,Basic Land - Mountain,True
+106549,FRA,Forest,basic,G,0,Basic Land - Forest,True
+106538,FRA,Plains,basic,W,0,Basic Land - Plains,True
+106540,FRA,Island,basic,U,0,Basic Land - Island,True
+106533,FRA,Mountain,basic,R,0,Basic Land - Mountain,True
+106547,FRA,Mountain,basic,R,0,Basic Land - Mountain,True
+106531,FRA,Swamp,basic,B,0,Basic Land - Swamp,True
+106535,FRA,Forest,basic,G,0,Basic Land - Forest,True
+106529,FRA,Island,basic,U,0,Basic Land - Island,True
+106536,FRA,Plains,basic,W,0,Basic Land - Plains,True
+106527,FRA,Plains,basic,W,0,Basic Land - Plains,True
+106543,FRA,Swamp,basic,B,0,Basic Land - Swamp,True
+106550,FRA,Forest,basic,G,0,Basic Land - Forest,True
+106539,FRA,Island,basic,U,0,Basic Land - Island,True
+106542,FRA,Swamp,basic,B,0,Basic Land - Swamp,True
+106546,FRA,Mountain,basic,R,0,Basic Land - Mountain,True
+106537,FRA,Plains,basic,W,0,Basic Land - Plains,True
+107830,FRA,Ajani Resolute,mythic,W,2,Legendary Planeswalker - Ajani,False
+107831,FRA,Gideon's Memorial,rare,W,2,Legendary Artifact,False
+107832,FRA,Liliana the Faultless,rare,W,1,Legendary Creature - Human Cleric,False
+107833,FRA,"Lyra, Archangel of Dawn",rare,W,3,Legendary Creature - Angel Knight,False
+107834,FRA,"Teyo, Lightshield Expert",uncommon,W,2,Legendary Creature - Human Cleric,False
+107835,FRA,"Thalia, the Survivor",uncommon,W,4,Legendary Creature - Human Soldier,False
+107836,FRA,"Chandra, Chill of Compliance",mythic,U,3,Legendary Planeswalker - Chandra,False
+107837,FRA,"Fblthp, Impossibly Lost",uncommon,U,2,Legendary Creature - Homunculus,False
+107838,FRA,Geist of Saint Thalia,uncommon,U,2,Legendary Creature - Spirit Cleric,False
+107839,FRA,"Jace, Reality Sculptor",rare,U,5,Legendary Planeswalker - Jace,False
+107840,FRA,"Lyra, Tolarian Archangel",rare,U,3,Legendary Creature - Angel Wizard,False
+107841,FRA,"Samut, Tyrant of Naktamun",rare,U,2,Legendary Creature - Human Wizard,False
+107842,FRA,"Garruk, Veiled Butcher",mythic,B,5,Legendary Planeswalker - Garruk,False
+107843,FRA,Gideon the Oathless,rare,B,3,Legendary Creature - Human Mercenary,False
+107844,FRA,Liliana the Repentant,rare,B,2,Legendary Creature - Human Warlock,False
+107845,FRA,"Teyo, Diamondblade Mage",uncommon,B,4,Legendary Creature - Human Warlock,False
+107846,FRA,"Winter, Tormented Loner",uncommon,B,3,Legendary Creature - Human Warlock,False
+107847,FRA,Ajani Unrelenting,mythic,R,6,Legendary Planeswalker - Ajani,False
+107848,FRA,"Chandra, Torch of Defiance",mythic,R,4,Legendary Planeswalker - Chandra,False
+107849,FRA,"Marwyn, the Clearcutter",uncommon,R,1,Legendary Creature - Elf Warrior,False
+107850,FRA,"Samut, Hazoret's Champion",rare,R,2,Legendary Creature - Human Warrior Cleric,False
+107851,FRA,"Winter, Team Player",uncommon,R,5,Legendary Creature - Human Warrior,False
+107852,FRA,"Fblthp, Knows the Way",uncommon,G,2,Legendary Creature - Homunculus Scout,False
+107853,FRA,"Garruk, Curse Breaker",mythic,G,5,Legendary Planeswalker - Garruk,False
+107854,FRA,"Marwyn, the Preserver",uncommon,G,2,Legendary Creature - Elf Druid,False
+107855,FRA,"Karn, Gilded Guardian",rare,BGRUW,5,Legendary Artifact Creature - Golem,False
+107856,FRA,"Tam, the Possibility",rare,BGRUW,3,Legendary Creature - Gorgon Wizard,False
+107857,FRA,"Vraska, Soul of Stone",rare,RUW,3,Legendary Creature - Gorgon Wizard,False
+107858,FRA,"Vraska, the Cutting Glare",rare,BG,3,Legendary Creature - Gorgon Assassin,False
+107859,FRA,"Karn, Argent Defender",rare,,2,Legendary Artifact Creature - Golem,False
+107860,FRA,Enlightened Confidant,mythic,W,2,Creature - Kor Cleric,False
+107861,FRA,Kindred Judgment,rare,W,7,Sorcery,False
+107862,FRA,Return to the Light Realms,mythic,W,9,Sorcery,False
+107863,FRA,Seasoned Cryomancer,mythic,U,3,Creature - Human Wizard,False
+107864,FRA,Darklight Phoenix,mythic,B,4,Creature - Phoenix,False
+107865,FRA,Rise of the Deathbringer,rare,B,5,Instant,False
+107866,FRA,Craterclaw Colossus,mythic,R,7,Artifact Creature - Beast Construct,False
+107867,FRA,Curse-Marred Demon,rare,R,4,Creature - Demon,False
+107868,FRA,Stingcaster Mage,mythic,R,2,Creature - Human Wizard,False
+107869,FRA,Hexhaven Invigorator,mythic,G,4,Creature - Chimera Horror,False
+107870,FRA,Omnipresence,mythic,G,8,Enchantment,False
+107871,FRA,Simulacrum Shaper,rare,G,3,Creature - Elf Druid,False
+107872,FRA,Frostbite Pyromental,rare,RU,3,Creature - Elemental,False
+107873,FRA,Germinate Recruits,rare,W,3,Instant,False
+107874,FRA,Repurposed Enforcer,rare,W,2,Creature - Human Soldier,False
+107875,FRA,Cruel Calculations,rare,U,3,Sorcery,False
+107876,FRA,Jace's Machinations,rare,U,3,Instant,False
+107877,FRA,Sphinx of False Conclusions,rare,U,4,Creature - Sphinx Illusion,False
+107878,FRA,Theorist's Proxy,rare,U,2,Creature - Illusion,False
+107879,FRA,Dark Matter Manipulator,rare,B,1,Creature - Human Warlock,False
+107880,FRA,Overwrite the Multiverse,mythic,B,6,Sorcery,False
+107881,FRA,Sanctum Lurker,rare,B,3,Creature - Horror,False
+107882,FRA,Vraska's Final Mercy,rare,B,2,Sorcery,False
+107883,FRA,Master of Barbs,rare,R,2,Creature - Lizard Bard,False
+107884,FRA,Gardenize,rare,G,3,Enchantment,False
+107885,FRA,Hungering Puppetbeast,rare,G,5,Artifact Creature - Beast Construct,False
+107886,FRA,Aerid Konstrari,mythic,GR,4,Legendary Creature - Elder Sphinx,False
+107887,FRA,Avatar of Burgeoning Echoes,mythic,GU,2,Creature - Avatar,False
+107888,FRA,Denzilore Fatehold,mythic,UW,4,Legendary Creature - Elder Sphinx,False
+107889,FRA,Entrust the Spark,rare,GU,5,Sorcery,False
+107890,FRA,Ingris Stingerquill,mythic,BR,3,Legendary Creature - Elder Sphinx,False
+107891,FRA,Kwia Vigorbloom,mythic,GW,6,Legendary Creature - Elder Sphinx,False
+107892,FRA,Null Summoner,rare,BU,4,Creature - Human Warlock,False
+107893,FRA,Proctor of Potential,rare,UW,2,Creature - Human Cleric,False
+107894,FRA,Solitary Cell,rare,RW,2,Artifact,False
+107895,FRA,Stinging Vitriol,rare,BR,2,Sorcery,False
+107896,FRA,Tenured Tethermage,rare,GR,3,Creature - Human Artificer,False
+107897,FRA,Uldaros Theorix,mythic,BU,6,Legendary Creature - Elder Sphinx,False
+107898,FRA,Flickering Hound,rare,W,4,Creature - Dog,False
+107899,FRA,Guiding Hydra,rare,W,1,Creature - Hydra Horror,False
+107900,FRA,Refute Destiny,uncommon,W,2,Sorcery,False
+107901,FRA,Precise Redaction,uncommon,U,2,Instant,False
+107902,FRA,"The Theorist, Jace Beleren",mythic,U,4,Legendary Planeswalker - Jace,False
+107903,FRA,Extrapolate the Impossible,rare,B,2,Sorcery,False
+107904,FRA,Lich's Relic,rare,B,1,Artifact - Equipment,False
+107905,FRA,Terminal Criticism,uncommon,B,2,Instant,False
+107906,FRA,Ajani's Anguish,rare,R,1,Enchantment,False
+107907,FRA,Draconic Visitor,rare,R,5,Creature - Dragon,False
+107908,FRA,Essence Burn,uncommon,R,2,Instant,False
+107909,FRA,Face Yourself,rare,R,7,Sorcery,False
+107910,FRA,Identity Echo,rare,R,3,Enchantment,False
+107911,FRA,Flourishing Grapple,uncommon,G,1,Instant,False
+107912,FRA,Puppet Crafting,rare,G,2,Enchantment - Aura,False
+107913,FRA,Tarmogoyf,mythic,G,2,Creature - Lhurgoyf,False
+107914,FRA,Verdant Kraken,rare,G,7,Creature - Plant Kraken,False
+107915,FRA,Solarium Sentry,rare,GW,2,Creature - Cat Soldier,False
+107916,FRA,Vindictive Triumph,rare,BW,3,Instant,False
+107917,FRA,The Echoverse Fulcrum,mythic,,2,Legendary Artifact,False
+107918,FRA,Hall of Echoes,rare,,0,Land,False
+107919,FRA,Roiling Canopy,rare,G,0,Land,False
+107920,FRA,Theorist's Sanctum,rare,U,0,Land - Island,False
+107921,FRA,Deserted Beach,rare,UW,0,Land,False
+107922,FRA,Haunted Ridge,rare,BR,0,Land,False
+107923,FRA,Overgrown Farmland,rare,GW,0,Land,False
+107924,FRA,Rockfall Vale,rare,GR,0,Land,False
+107925,FRA,Shipwreck Marsh,rare,BU,0,Land,False
+107926,FRA,"Emrakul, the Exigent Doom",mythic,,10,Legendary Creature - Eldrazi,False
+107927,FRA,Loyal Tutor,mythic,W,1,Instant,False
+107928,FRA,"The Theorist, Jace Beleren",mythic,U,4,Legendary Planeswalker - Jace,False
+107929,FRA,Gardenize,mythic,G,3,Enchantment,False
+107930,FRA,Aerid Konstrari,mythic,GR,4,Legendary Creature - Elder Sphinx,False
+107931,FRA,Denzilore Fatehold,mythic,UW,4,Legendary Creature - Elder Sphinx,False
+107932,FRA,Ingris Stingerquill,mythic,BR,3,Legendary Creature - Elder Sphinx,False
+107933,FRA,Kwia Vigorbloom,mythic,GW,6,Legendary Creature - Elder Sphinx,False
+107934,FRA,Uldaros Theorix,mythic,BU,6,Legendary Creature - Elder Sphinx,False
+107935,FRA,"Codie, Ravenous Codex",mythic,BGRUW,3,Legendary Artifact Creature - Book Construct,False
+106228,FRA,Seed Suture,common,GW,1,Sorcery,False
+106254,FRA,Unwind History,rare,U,2,Sorcery,False
+106266,FRA,Peer Review,common,UW,3,Sorcery,False
+106275,FRA,Arc of Fortune,rare,U,3,Sorcery,False
+106278,FRA,Ancestral Craving,mythic,B,1,Instant,False
+106300,FRA,Omit Variables,common,BU,1,Sorcery,False
+106316,FRA,Vicious Verse,common,BR,1,Sorcery,False
+106322,FRA,Improvised Act,rare,R,1,Sorcery,False
+106324,FRA,Molten Tide,rare,R,1,Instant,False
+106334,FRA,Enroot,rare,G,1,Sorcery,False
+106340,FRA,Soul Tether,uncommon,GR,3,Sorcery,False
+106366,FRA,Seed Suture,common,GW,1,Sorcery,False
+106370,FRA,Peer Review,common,UW,3,Sorcery,False
+106377,FRA,Soul Tether,common,GR,3,Sorcery,False
+106382,FRA,Omit Variables,uncommon,BU,1,Sorcery,False
+106386,FRA,Peer Review,uncommon,UW,3,Sorcery,False
+106392,FRA,Vicious Verse,uncommon,BR,1,Sorcery,False
+106398,FRA,Omit Variables,common,BU,1,Sorcery,False
+106404,FRA,Seed Suture,uncommon,GW,1,Sorcery,False
+106408,FRA,Vicious Verse,common,BR,1,Sorcery,False
+106410,FRA,Soul Tether,uncommon,GR,3,Sorcery,False
+107945,FRC,The Ur-Sphinx,rare,BUW,9,Legendary Creature - Sphinx Avatar,False
+107953,FRC,Arcane Signet,uncommon,,2,Artifact,False
+107940,FRC,"Avacyn, Angel of Horror",rare,B,8,Legendary Creature - Angel,False
+107941,FRC,"Jhoira, Weatherlight Corsair",rare,B,6,Legendary Creature - Human Pirate,False
+106576,FRC,"Jace, Multiverse Architect",mythic,BRUW,5,Legendary Planeswalker - Jace,False
+107942,FRC,"Venser, Fervent Forger",rare,R,6,Legendary Creature - Human Sorcerer,False
+107955,FRC,Command Tower,common,,0,Land,False
+107938,FRC,"Ob Nixilis, the Ascended",rare,W,7,Legendary Creature - Angel,False
+107956,FRC,Reflecting Pool,rare,,0,Land,False
+107948,FRC,"Memnarch, the Warden",rare,,10,Legendary Artifact Creature - Wizard,False
+107943,FRC,"Niv-Mizzet, Ghost Counsel",rare,BW,6,Legendary Creature - Spirit Dragon,False
+107936,FRC,"Omnath, Locus of the Void",rare,,7,Legendary Creature - Elemental,False
+107947,FRC,"Ginger, Queen of Sweets",rare,,6,Legendary Artifact Creature - Food Noble,False
+106577,FRC,"Nissa, Leyline Tamer",mythic,BRUW,7,Legendary Creature - Elf Wizard,False
+107944,FRC,"Tamiyo, Upriser Crowned",rare,RW,6,Legendary Creature - Moonfolk Warrior,False
+109218,FRC,Gingerbrute,uncommon,,1,Artifact Creature - Food Golem,False
+107776,Y26,Bend Mortal Limits,uncommon,B,1,Sorcery,False
+107777,Y26,Boisterous Clique,rare,B,3,Creature - Faerie Warlock,False
+107778,Y26,Searing Soloist,rare,R,4,Creature - Orc Bard,False
+107779,Y26,Sparks Ablaze,uncommon,R,1,Instant,False
+107780,Y26,"Etali, Primal Garden",rare,G,7,Legendary Creature - Elder Dinosaur,False
+107781,Y26,Selfless Germinator,uncommon,G,1,Creature - Treefolk Druid,False
+107782,Y26,Nylea's Oracle,rare,G,2,Creature - Centaur Druid,False
+107783,Y26,Banescale Serpent,rare,RU,5,Creature - Serpent,False
+107784,Y26,The Bloodbile Swarm,rare,BR,5,Legendary Creature - Elemental Insect,False
+107785,Y26,Change the Narrative,rare,UW,3,Enchantment,False
+107786,Y26,Diabolic Formula,rare,BU,2,Enchantment,False
+107787,Y26,"Dina, Flesh Sower",uncommon,GW,2,Legendary Creature - Dryad Cleric,False
+107788,Y26,Enter the Eternities,mythic,GU,2,Sorcery,False
+107789,Y26,Flourishing Forces,rare,GW,3,Sorcery,False
+107790,Y26,"Killian, Spotlight Chaser",uncommon,BR,2,Legendary Creature - Human Bard,False
+107791,Y26,"Quintorius, Fate Splitter",mythic,UW,5,Legendary Planeswalker - Quintorius,False
+107792,Y26,"Rootha, Ardent Artisan",uncommon,GR,2,Legendary Creature - Orc Artificer,False
+107794,Y26,Salvaged Imitations,rare,GR,2,Sorcery,False
+107795,Y26,Zimone the Calculating,uncommon,BU,2,Legendary Creature - Human Warlock,False
+107797,Y26,Willbound Quill,mythic,,4,Artifact,False
+107798,Y26,Potential Horizon,rare,,0,Land,False
+109591,Y26,Asymmetry Sage,uncommon,U,1,Creature - Human Wizard,False
+107767,Y26,"Oko, Lord of the Fae",mythic,W,3,Legendary Planeswalker - Oko,False
+107768,Y26,Prophet of the Planeswalker,uncommon,W,2,Creature - Human Cleric,False
+107769,Y26,"Valgavoth, the Lifeline",rare,W,3,Legendary Creature - Insect Angel,False
+107770,Y26,Crux of the Theory,uncommon,U,2,Enchantment,False
+107771,Y26,Echogoyfs,rare,U,1,Creature - Lhurgoyf,False
+107772,Y26,Jace's Saga,rare,U,0,Enchantment Land - Saga,False
+107773,Y26,Paradox Kraken,rare,U,6,Creature - Kraken,False
+107774,Y26,Remnants of Beleren,mythic,U,2,Artifact,False
+107775,Y26,Avoided Stairwurm,rare,B,1,Artifact Creature - Wurm,False
+107793,Y26,Next Iteration,uncommon,GR,1,Sorcery,False
+107796,Y26,Simple Subtraction,uncommon,BU,2,Instant,False
+108029,Y26,Enter the Eternities Ability Template,mythic,G,0,Artifact,False
+107807,Y26,Jace Beleren,mythic,U,3,Legendary Planeswalker - Jace,False
+107808,Y26,Jace Reawakened,mythic,U,2,Legendary Planeswalker - Jace,False
+107809,Y26,"Jace, Arcane Strategist",mythic,U,6,Legendary Planeswalker - Jace,False
+107810,Y26,"Jace, Architect of Thought",mythic,U,4,Legendary Planeswalker - Jace,False
+107811,Y26,"Jace, Ingenious Mind-Mage",mythic,U,6,Legendary Planeswalker - Jace,False
+107812,Y26,"Jace, Memory Adept",mythic,U,5,Legendary Planeswalker - Jace,False
+107813,Y26,"Jace, Mirror Mage",mythic,U,3,Legendary Planeswalker - Jace,False
+107814,Y26,"Jace, Reality Sculptor",rare,U,5,Legendary Planeswalker - Jace,False
+107815,Y26,"Jace, Vryn's Prodigy",mythic,U,2,Legendary Creature - Human Wizard,False
+107816,Y26,"Jace, Telepath Unbound",mythic,U,0,Legendary Planeswalker - Jace,False
+107817,Y26,"Jace, the Living Guildpact",mythic,U,4,Legendary Planeswalker - Jace,False
+107818,Y26,"Jace, the Mind Sculptor",mythic,U,4,Legendary Planeswalker - Jace,False
+107819,Y26,"Jace, the Perfected Mind",mythic,U,4,Legendary Planeswalker - Jace,False
+107820,Y26,"Jace, Unraveler of Secrets",mythic,U,5,Legendary Planeswalker - Jace,False
+107821,Y26,"Jace, Wielder of Mysteries",rare,U,4,Legendary Planeswalker - Jace,False
+107822,Y26,Jace's Sentinel,uncommon,U,2,Creature - Merfolk Warrior,False
+107823,Y26,Kraken Hatchling,common,U,1,Creature - Kraken,False
+107824,Y26,"The Theorist, Jace Beleren",mythic,U,4,Legendary Planeswalker - Jace,False
+107825,Y26,Aria of Flame,rare,R,3,Enchantment,False
+107826,Y26,Nylea's Oracle,rare,G,2,Creature - Centaur Druid,False
+107827,Y26,Seed of Hope,common,G,1,Instant,False
+107828,Y26,Mind Stone,uncommon,,2,Artifact,False
+107829,Y26,Tropical Island,rare,GU,0,Land - Forest Island,False

@@ -494,5 +494,13 @@
     "validation_accuracy": 70.99978637043367,
     "num_epochs": 108,
     "training_date": "2026-09-04 17:40:05"
+  },
+  {
+    "experiment_name": "FRA_Premier",
+    "training_picks": 72264,
+    "validation_picks": 18156,
+    "validation_accuracy": 67.92795769993391,
+    "num_epochs": 54,
+    "training_date": "2026-10-23 04:38:52"
   }
 ]
