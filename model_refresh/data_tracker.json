@@ -1,21 +1,21 @@
 {
-  "most_recent_set": "MSH",
-  "last_cards_update": "2026-07-09",
-  "premier_draft_last_updated": "2026-07-07",
+  "most_recent_set": "TRK",
+  "last_cards_update": "2026-11-29",
+  "premier_draft_last_updated": "2026-11-26",
   "traditional_draft_last_updated": "2026-01-10",
-  "last_check_timestamp": "2026-07-09T07:19:30.938726",
+  "last_check_timestamp": "2026-11-29T23:06:23",
   "notes": "This file tracks the most recent MTG set and update dates for Premier & Traditional draft data to avoid redundant downloads and processing.",
   "picktwodraft_last_updated": null,
   "picktwodraft_set": "OM1",
   "last_training_logs": [
     {
-      "experiment_name": "MSH_Premier",
-      "training_picks": 78342,
-      "validation_picks": 19648,
-      "validation_accuracy": 67.75753257328991,
-      "num_epochs": 40,
-      "training_date": "2026-07-09 07:19:29"
+      "experiment_name": "TRK_Premier",
+      "training_picks": 31048,
+      "validation_picks": 7809,
+      "validation_accuracy": 65.41170444359072,
+      "num_epochs": 14,
+      "training_date": "2026-11-29 23:06:22"
     }
   ],
-  "last_training_timestamp": "2026-07-09T07:19:30.938713"
+  "last_training_timestamp": "2026-11-29T23:06:23"
 }

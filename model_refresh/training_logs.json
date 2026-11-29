@@ -502,5 +502,13 @@
     "validation_accuracy": 67.92795769993391,
     "num_epochs": 54,
     "training_date": "2026-10-23 04:38:52"
+  },
+  {
+    "experiment_name": "TRK_Premier",
+    "training_picks": 31048,
+    "validation_picks": 7809,
+    "validation_accuracy": 65.41170444359072,
+    "num_epochs": 14,
+    "training_date": "2026-11-29 23:06:22"
   }
 ]

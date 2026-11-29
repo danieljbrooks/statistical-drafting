@@ -9953,6 +9953,7 @@ id,expansion,name,rarity,color_identity,mana_value,types,is_booster
 71574,MH1,Talisman of Hierarchy,uncommon,BW,2,Artifact,True
 71588,MH1,Sunbaked Canyon,rare,RW,0,Land,True
 71571,MH1,Talisman of Conviction,uncommon,RW,2,Artifact,True
+71509,MH1,Hexdrinker,mythic,G,1,Creature - Snake,True
 71393,MH1,Force of Negation,rare,U,3,Instant,True
 71573,MH1,Talisman of Curiosity,uncommon,GU,2,Artifact,True
 71570,MH1,Sword of Truth and Justice,mythic,,3,Artifact - Equipment,True
@@ -9965,6 +9966,7 @@ id,expansion,name,rarity,color_identity,mana_value,types,is_booster
 76216,MH2,Thornglint Bridge,common,GW,0,Artifact Land,True
 76177,MH2,Academy Manufactor,rare,,3,Artifact Creature - Assembly-Worker,True
 77056,MH2,Marsh Flats,rare,,0,Land,True
+76970,MH2,Persist,rare,B,2,Sorcery,True
 76976,MH2,"Tourach, Dread Cantor",mythic,B,2,Legendary Creature - Human Cleric,True
 77067,MH2,"Titania, Protector of Argoth",mythic,G,5,Legendary Creature - Elemental,True
 76206,MH2,Mistvault Bridge,common,BU,0,Artifact Land,True
@@ -9989,11 +9991,13 @@ id,expansion,name,rarity,color_identity,mana_value,types,is_booster
 76955,MH2,Dauthi Voidwalker,rare,B,2,Creature - Dauthi Rogue,True
 76213,MH2,Silverbluff Bridge,common,RU,0,Artifact Land,True
 77063,MH2,Verdant Catacombs,rare,,0,Land,True
+76002,MH2,Lose Focus,common,U,2,Instant,True
 76158,MH2,"Grist, the Hunger Tide",mythic,BG,3,Legendary Planeswalker - Grist,True
 76215,MH2,Tanglepool Bridge,common,GU,0,Artifact Land,True
 76260,MH2,Zuran Orb,uncommon,,0,Artifact,True
 76212,MH2,Goldmire Bridge,common,BW,0,Artifact Land,True
 76186,MH2,Kaldra Compleat,mythic,,7,Legendary Artifact - Equipment,True
+77045,MH2,Scion of Draco,mythic,,12,Artifact Creature - Dragon,True
 89788,CLB,Mystery Key,uncommon,U,2,Artifact - Equipment,True
 87968,2X2,Darksteel Plate,rare,,3,Artifact - Equipment,True
 87848,2X2,Bloodbraid Elf,uncommon,GR,4,Creature - Elf Berserker,True
@@ -26849,39 +26853,39 @@ id,expansion,name,rarity,color_identity,mana_value,types,is_booster
 106577,FRC,"Nissa, Leyline Tamer",mythic,BRUW,7,Legendary Creature - Elf Wizard,False
 107944,FRC,"Tamiyo, Upriser Crowned",rare,RW,6,Legendary Creature - Moonfolk Warrior,False
 109218,FRC,Gingerbrute,uncommon,,1,Artifact Creature - Food Golem,False
-107776,Y26,Bend Mortal Limits,uncommon,B,1,Sorcery,False
-107777,Y26,Boisterous Clique,rare,B,3,Creature - Faerie Warlock,False
-107778,Y26,Searing Soloist,rare,R,4,Creature - Orc Bard,False
-107779,Y26,Sparks Ablaze,uncommon,R,1,Instant,False
-107780,Y26,"Etali, Primal Garden",rare,G,7,Legendary Creature - Elder Dinosaur,False
-107781,Y26,Selfless Germinator,uncommon,G,1,Creature - Treefolk Druid,False
-107782,Y26,Nylea's Oracle,rare,G,2,Creature - Centaur Druid,False
-107783,Y26,Banescale Serpent,rare,RU,5,Creature - Serpent,False
-107784,Y26,The Bloodbile Swarm,rare,BR,5,Legendary Creature - Elemental Insect,False
-107785,Y26,Change the Narrative,rare,UW,3,Enchantment,False
-107786,Y26,Diabolic Formula,rare,BU,2,Enchantment,False
-107787,Y26,"Dina, Flesh Sower",uncommon,GW,2,Legendary Creature - Dryad Cleric,False
-107788,Y26,Enter the Eternities,mythic,GU,2,Sorcery,False
-107789,Y26,Flourishing Forces,rare,GW,3,Sorcery,False
-107790,Y26,"Killian, Spotlight Chaser",uncommon,BR,2,Legendary Creature - Human Bard,False
-107791,Y26,"Quintorius, Fate Splitter",mythic,UW,5,Legendary Planeswalker - Quintorius,False
-107792,Y26,"Rootha, Ardent Artisan",uncommon,GR,2,Legendary Creature - Orc Artificer,False
-107794,Y26,Salvaged Imitations,rare,GR,2,Sorcery,False
-107795,Y26,Zimone the Calculating,uncommon,BU,2,Legendary Creature - Human Warlock,False
-107797,Y26,Willbound Quill,mythic,,4,Artifact,False
-107798,Y26,Potential Horizon,rare,,0,Land,False
-109591,Y26,Asymmetry Sage,uncommon,U,1,Creature - Human Wizard,False
-107767,Y26,"Oko, Lord of the Fae",mythic,W,3,Legendary Planeswalker - Oko,False
-107768,Y26,Prophet of the Planeswalker,uncommon,W,2,Creature - Human Cleric,False
-107769,Y26,"Valgavoth, the Lifeline",rare,W,3,Legendary Creature - Insect Angel,False
-107770,Y26,Crux of the Theory,uncommon,U,2,Enchantment,False
-107771,Y26,Echogoyfs,rare,U,1,Creature - Lhurgoyf,False
-107772,Y26,Jace's Saga,rare,U,0,Enchantment Land - Saga,False
-107773,Y26,Paradox Kraken,rare,U,6,Creature - Kraken,False
-107774,Y26,Remnants of Beleren,mythic,U,2,Artifact,False
-107775,Y26,Avoided Stairwurm,rare,B,1,Artifact Creature - Wurm,False
+107776,Y26,Bend Mortal Limits,uncommon,B,1,Sorcery,True
+107777,Y26,Boisterous Clique,rare,B,3,Creature - Faerie Warlock,True
+107778,Y26,Searing Soloist,rare,R,4,Creature - Orc Bard,True
+107779,Y26,Sparks Ablaze,uncommon,R,1,Instant,True
+107780,Y26,"Etali, Primal Garden",rare,G,7,Legendary Creature - Elder Dinosaur,True
+107781,Y26,Selfless Germinator,uncommon,G,1,Creature - Treefolk Druid,True
+107782,Y26,Nylea's Oracle,rare,G,2,Creature - Centaur Druid,True
+107783,Y26,Banescale Serpent,rare,RU,5,Creature - Serpent,True
+107784,Y26,The Bloodbile Swarm,rare,BR,5,Legendary Creature - Elemental Insect,True
+107785,Y26,Change the Narrative,rare,UW,3,Enchantment,True
+107786,Y26,Diabolic Formula,rare,BU,2,Enchantment,True
+107787,Y26,"Dina, Flesh Sower",uncommon,GW,2,Legendary Creature - Dryad Cleric,True
+107788,Y26,Enter the Eternities,mythic,GU,2,Sorcery,True
+107789,Y26,Flourishing Forces,rare,GW,3,Sorcery,True
+107790,Y26,"Killian, Spotlight Chaser",uncommon,BR,2,Legendary Creature - Human Bard,True
+107791,Y26,"Quintorius, Fate Splitter",mythic,UW,5,Legendary Planeswalker - Quintorius,True
+107792,Y26,"Rootha, Ardent Artisan",uncommon,GR,2,Legendary Creature - Orc Artificer,True
+107794,Y26,Salvaged Imitations,rare,GR,2,Sorcery,True
+107795,Y26,Zimone the Calculating,uncommon,BU,2,Legendary Creature - Human Warlock,True
+107797,Y26,Willbound Quill,mythic,,4,Artifact,True
+107798,Y26,Potential Horizon,rare,,0,Land,True
+109591,Y26,Asymmetry Sage,uncommon,U,1,Creature - Human Wizard,True
+107767,Y26,"Oko, Lord of the Fae",mythic,W,3,Legendary Planeswalker - Oko,True
+107768,Y26,Prophet of the Planeswalker,uncommon,W,2,Creature - Human Cleric,True
+107769,Y26,"Valgavoth, the Lifeline",rare,W,3,Legendary Creature - Insect Angel,True
+107770,Y26,Crux of the Theory,uncommon,U,2,Enchantment,True
+107771,Y26,Echogoyfs,rare,U,1,Creature - Lhurgoyf,True
+107772,Y26,Jace's Saga,rare,U,0,Enchantment Land - Saga,True
+107773,Y26,Paradox Kraken,rare,U,6,Creature - Kraken,True
+107774,Y26,Remnants of Beleren,mythic,U,2,Artifact,True
+107775,Y26,Avoided Stairwurm,rare,B,1,Artifact Creature - Wurm,True
 107793,Y26,Next Iteration,uncommon,GR,1,Sorcery,False
-107796,Y26,Simple Subtraction,uncommon,BU,2,Instant,False
+107796,Y26,Simple Subtraction,uncommon,BU,2,Instant,True
 108029,Y26,Enter the Eternities Ability Template,mythic,G,0,Artifact,False
 107807,Y26,Jace Beleren,mythic,U,3,Legendary Planeswalker - Jace,False
 107808,Y26,Jace Reawakened,mythic,U,2,Legendary Planeswalker - Jace,False
@@ -26906,3 +26910,515 @@ id,expansion,name,rarity,color_identity,mana_value,types,is_booster
 107827,Y26,Seed of Hope,common,G,1,Instant,False
 107828,Y26,Mind Stone,uncommon,,2,Artifact,False
 107829,Y26,Tropical Island,rare,GU,0,Land - Forest Island,False
+7103,MIR,Lion's Eye Diamond,rare,,0,Artifact,True
+11931,USG,Tolarian Academy,rare,U,0,Legendary Land,True
+11897,USG,Exhume,common,B,2,Sorcery,True
+12399,USG,Sneak Attack,rare,R,4,Enchantment,True
+108082,TDC,Hero of Bladehold,mythic,W,4,Creature - Human Knight,False
+39587,MBS,Blightsteel Colossus,mythic,,12,Artifact Creature - Phyrexian Golem,True
+38203,SOM,Galvanic Blast,common,R,1,Instant,True
+103297,BLC,Jacked Rabbit,rare,W,2,Creature - Rabbit Warrior,False
+35737,WWK,Stoneforge Mystic,rare,W,2,Creature - Kor Artificer,True
+52769,WWK,"Jace, the Mind Sculptor",mythic,U,4,Legendary Planeswalker - Jace,True
+9279,WTH,Doomsday,rare,B,3,Sorcery,True
+16811,ODY,Upheaval,rare,U,6,Sorcery,True
+31125,ALA,Tidehollow Sculler,uncommon,BW,2,Artifact Creature - Zombie,True
+16154,APC,Vindicate,rare,BW,3,Sorcery,True
+32284,ARB,Qasali Pridemage,common,GW,2,Creature - Cat Wizard,True
+46781,CHK,"Kiki-Jiki, Mirror Breaker",rare,R,5,Legendary Creature - Goblin Shaman,True
+21519,CHK,Through the Breach,rare,R,5,Instant - Arcane,True
+15267,PLS,Flametongue Kavu,uncommon,R,4,Creature - Kavu,True
+106007,P02,Nature's Lore,common,G,2,Sorcery,True
+24297,DIS,Utopia Sprawl,common,G,1,Enchantment - Aura,True
+10685,EXO,City of Traitors,rare,,0,Land,True
+10519,EXO,Oath of Druids,rare,G,2,Enchantment,True
+99709,M3C,Bloodbraid Challenger,rare,GR,5,Creature - Elf Berserker,False
+88677,IMA,Mana Drain,mythic,U,2,Instant,True
+24449,ICE,Orcish Lumberjack,common,GR,1,Creature - Orc,True
+55607,C13,True-Name Nemesis,rare,U,3,Creature - Merfolk Rogue,False
+55955,C13,Basalt Monolith,uncommon,,3,Artifact,False
+108380,LEA,Black Lotus,rare,,0,Artifact,False
+64675,AER,Walking Ballista,rare,,0,Artifact Creature - Construct,True
+83093,C21,Pest Infestation,rare,G,1,Sorcery,False
+100915,MOC,Guardian Scalelord,rare,W,5,Creature - Dragon,False
+103171,EOC,Baloth Prime,rare,G,4,Creature - Beast,False
+102238,VOC,Occult Epiphany,rare,U,1,Instant,False
+103046,DSC,Ursine Monstrosity,rare,G,3,Creature - Bear Mutant,False
+108381,LEA,Ancestral Recall,mythic,U,1,Instant,True
+106789,TRK,"Saru, Unthreatened",uncommon,G,3,Legendary Creature - Kelpien Officer,True
+106859,TRK,Federation Outpost,rare,W,0,Land,True
+106818,TRK,The Inner Light,rare,GW,5,Enchantment - Saga,True
+106758,TRK,The Wrath of Khan,rare,R,3,Enchantment - Saga,True
+106826,TRK,"Nog, Ambitious Cadet",rare,BG,2,Legendary Creature - Ferengi Rogue,True
+106800,TRK,Warp Speed,uncommon,GU,3,Enchantment,True
+106580,TRK,Antagonist Incorporator,rare,W,2,Artifact Creature - Borg,True
+106599,TRK,Malfunctioning Holodeck,common,W,3,Artifact,True
+106900,TRK,Mountain,basic,R,0,Basic Land - Mountain,True
+106896,TRK,Island,basic,U,0,Basic Land - Island,True
+106607,TRK,Primary Unimatrix Adjunct,rare,W,4,Artifact Creature - Borg,True
+106785,TRK,Mugato,uncommon,G,5,Creature - Ape Beast,True
+106763,TRK,Captain Jonathan Archer,rare,G,3,Legendary Creature - Human Officer,True
+106699,TRK,Overflow Submatrix,rare,B,3,Artifact Creature - Borg,True
+106676,TRK,Collective Drone,uncommon,B,2,Artifact Creature - Borg,True
+106792,TRK,Stable Wormhole,rare,G,3,Enchantment,True
+106832,TRK,"Vash, Freelance Archaeologist",uncommon,BG,3,Legendary Creature - Human Rogue Scientist,True
+106684,TRK,Fugitive Listener,common,B,3,Creature - El-Aurian Scout,True
+106674,TRK,Cha'DIch Investigator,common,B,5,Creature - Klingon Warrior,True
+106654,TRK,Romulan Bird-of-Prey,rare,U,2,Artifact - Spacecraft,True
+106625,TRK,Cetacean Ops,common,U,4,Creature - Whale Officer,True
+106787,TRK,Photosynthetic Physician,common,G,5,Creature - Plant Doctor,True
+106811,TRK,"The Doctor, EMH",uncommon,GW,5,Legendary Artifact Creature - Illusion Doctor,True
+106786,TRK,"Neelix, Moral Support",uncommon,G,2,Legendary Creature - Talaxian Advisor,True
+106742,TRK,"Q, Stacking the Deck",mythic,R,4,Legendary Creature - Q,True
+106855,TRK,Blood Crypt,rare,BR,0,Land - Swamp Mountain,True
+106841,TRK,Engineered Explosives,rare,,0,Artifact,True
+106803,TRK,All Good Things . . .,rare,GU,5,Enchantment - Saga,True
+106745,TRK,Reckless Impulse,common,R,2,Sorcery,True
+106717,TRK,Brazen Bluff,rare,R,2,Instant,True
+106649,TRK,Marooned,common,U,1,Enchantment - Aura,True
+106701,TRK,Relentless Drednok,common,B,1,Artifact Creature - Robot,True
+106776,TRK,First Contact,common,G,2,Instant,True
+106805,TRK,The City on the Edge of Forever,rare,BW,5,Enchantment - Saga,True
+106797,TRK,Test of Courage,uncommon,G,1,Instant,True
+106902,TRK,Forest,basic,G,0,Basic Land - Forest,True
+106766,TRK,Cold-Blooded Crew,common,G,6,Creature - Gorn Warrior,True
+106791,TRK,Species 8472,uncommon,G,6,Creature - Insect Beast,True
+106874,TRK,Starfleet Academy,mythic,,0,Legendary Land,True
+106831,TRK,The Traveler,uncommon,GU,2,Legendary Creature - Scout,True
+106585,TRK,Command Decision,common,W,2,Sorcery,True
+106827,TRK,"Phlox, Unorthodox Doctor",uncommon,GW,4,Legendary Creature - Denobulan Doctor,True
+106849,TRK,"U.S.S. Cerritos, Following Up",uncommon,,5,Legendary Artifact - Spacecraft,True
+106798,TRK,"U.S.S. Discovery, at Black Alert",rare,G,5,Legendary Artifact - Spacecraft,True
+106582,TRK,"Brad Boimler, Eager Ensign",uncommon,W,2,Legendary Creature - Human Officer,True
+106629,TRK,"Data, New Life",uncommon,U,2,Legendary Artifact Creature - Android Scientist,True
+106734,TRK,"Lwaxana Troi, Charming Guest",rare,R,2,Legendary Creature - Betazoid Advisor,True
+106806,TRK,"Cleveland Booker, Empath",uncommon,GR,4,Legendary Creature - Kwejian Rogue,True
+106853,TRK,Artificial Anomaly,uncommon,B,0,Land,True
+106772,TRK,Dominion Supervisor,common,G,3,Creature - Vorta Doctor,True
+106698,TRK,Organic Avulsion Unit,uncommon,B,3,Artifact Creature - Borg,True
+106851,TRK,Warp Core,common,,2,Artifact,True
+106714,TRK,Academy Instructor,uncommon,R,3,Creature - Bolian Officer,True
+106731,TRK,Khaaaaaaaaaaaannn!,uncommon,R,1,Instant,True
+106760,TRK,Amok Time,uncommon,G,3,Enchantment - Saga,True
+106630,TRK,Deep Space Scan,rare,U,6,Sorcery,True
+106743,TRK,"Quark, Humble Proprietor",mythic,R,3,Legendary Creature - Ferengi Rogue,True
+106782,TRK,"Jake Sisko, War Correspondent",uncommon,G,2,Legendary Creature - Human Citizen,True
+106821,TRK,Live Long and Prosper,rare,UW,7,Sorcery,True
+106600,TRK,The Measure of a Man,uncommon,W,3,Enchantment - Saga,True
+106739,TRK,Planetary Bombardment,common,R,1,Sorcery,True
+106850,TRK,"U.S.S. Enterprise-D, Galaxy-Class",rare,,3,Legendary Artifact - Spacecraft,True
+106795,TRK,Syndicate Liquidators,uncommon,G,5,Creature - Orion Pirate,True
+106640,TRK,"H.M.S. Bounty, Unlikely Timeship",rare,U,5,Legendary Artifact - Spacecraft,True
+106761,TRK,Astute Terraformer,common,G,2,Creature - Vulcan Scientist,True
+106755,TRK,Transporter Malfunction,uncommon,R,2,Sorcery,True
+106775,TRK,Final Frontier,common,G,3,Sorcery,True
+106833,TRK,"Worf, Honor-Bound Warrior",uncommon,RW,2,Legendary Creature - Klingon Warrior Officer,True
+106613,TRK,Shuttle Ace,common,W,5,Creature - Kelpien Pilot,True
+106653,TRK,Open Communications,common,U,1,Sorcery,True
+106587,TRK,Conquest Mission,uncommon,W,3,Enchantment,True
+106774,TRK,"Dr. Leonard ""Bones"" McCoy",rare,G,3,Legendary Creature - Human Doctor,True
+106583,TRK,Captain Benjamin Sisko,rare,BGRUW,2,Legendary Creature - Human Officer,True
+106666,TRK,"Wesley Crusher, Starfleet Cadet",rare,U,4,Legendary Creature - Human Officer,True
+106687,TRK,"Georgiou, Terran Emperor",mythic,B,6,Legendary Creature - Human Rogue Noble,True
+106750,TRK,Starfleet Security,common,R,1,Creature - Human Officer,True
+106660,TRK,Suurok-Class Science Vessel,common,U,3,Artifact - Spacecraft,True
+106632,TRK,Emergency Holographic Crew,common,U,4,Artifact Creature - Illusion Officer,True
+106771,TRK,Dominion Assault Force,common,G,4,Creature - Jem'Hadar Warrior,True
+106690,TRK,"Gul Dukat, Colonial Prefect",mythic,B,7,Legendary Creature - Cardassian Rogue,True
+106834,TRK,Year of Hell,rare,RU,3,Enchantment - Saga,True
+106778,TRK,Holo-Engineer,rare,G,4,Creature - Human Artificer,True
+106609,TRK,"Rutherford, Upgraded Ensign",uncommon,W,3,Legendary Creature - Human Artificer,True
+106868,TRK,Qo'noS,common,BR,0,Land - Planet,True
+106770,TRK,"David and Carol Marcus, Creators",uncommon,G,3,Legendary Creature - Human Scientist,True
+106878,TRK,Temple Garden,rare,GW,0,Land - Forest Plains,True
+106704,TRK,Salt Vampire,rare,B,2,Creature - Vampire Shapeshifter,True
+106769,TRK,Dathon and Picard at El-Adrel,common,G,3,Instant,True
+106759,TRK,Adversary by Algorithm,uncommon,G,3,Sorcery,True
+106840,TRK,Deep Space 9,mythic,,9,Legendary Artifact - Spacecraft,True
+106820,TRK,"Kirk, Commanding Officer",uncommon,RW,3,Legendary Creature - Human Officer,True
+106783,TRK,MACO Strike Team,rare,G,1,Creature - Human Soldier,True
+106815,TRK,"Gray and Adira, Forever Joined",uncommon,RU,4,Legendary Creature - Trill Human Officer,True
+106779,TRK,Hologram Stalker,uncommon,G,6,Creature - Hirogen Warrior,True
+106812,TRK,The Duras Sisters,uncommon,BR,2,Legendary Creature - Klingon Warrior,True
+106588,TRK,"Deanna Troi, Psychic Counsel",rare,W,2,Legendary Creature - Betazoid Human Advisor,True
+106683,TRK,"Elim Garak, Simple Tailor",rare,B,3,Legendary Creature - Cardassian Rogue,True
+106678,TRK,D'Ghor Bloodletter,uncommon,B,3,Creature - Klingon Assassin,True
+106810,TRK,"Dathon, His Heart Open",rare,GRU,3,Legendary Creature - Tamarian Officer,True
+106581,TRK,Assembly Specialist,uncommon,W,2,Artifact Creature - Borg,True
+106768,TRK,"Culber and Stamets, Star-Crossed",uncommon,G,4,Legendary Creature - Human Doctor Artificer,True
+106835,TRK,"Zero, Incorporeal Sensate",uncommon,BW,3,Legendary Artifact Creature - Medusan Scientist,True
+106631,TRK,Dominion Saboteur,uncommon,U,5,Creature - Shapeshifter,True
+106692,TRK,Hive Mind Coprocessor,uncommon,B,5,Artifact Creature - Borg,True
+106754,TRK,Test of Identity,uncommon,R,2,Instant,True
+106623,TRK,Anthropological Mission,uncommon,U,3,Enchantment,True
+106593,TRK,Excalbian Gamemaster,mythic,W,6,Creature - Excalbian,True
+106664,TRK,"V'Ger, the Intruder",uncommon,U,7,Legendary Artifact Creature - Construct,True
+106721,TRK,Captain's Tutelage,common,R,2,Enchantment - Aura,True
+106822,TRK,"Locutus, the One Who Speaks",uncommon,BW,2,Legendary Artifact Creature - Borg,True
+106879,TRK,Temporal Anomaly,uncommon,G,0,Land,True
+106837,TRK,Combadge,uncommon,,3,Artifact - Communicator Equipment,True
+106626,TRK,Cloak and Phaser,uncommon,U,9,Sorcery,True
+106635,TRK,Enterprise NX-01,uncommon,U,4,Legendary Artifact - Spacecraft,True
+106854,TRK,Bajor,common,RW,0,Land - Planet,True
+106825,TRK,Mirror Universe Intrusion,rare,BU,3,Sorcery,True
+106728,TRK,Genesis Effect,common,R,5,Instant,True
+106824,TRK,"L'Rell, Fierce Visionary",uncommon,BR,3,Legendary Creature - Klingon Warrior,True
+106633,TRK,Energize,uncommon,U,2,Sorcery,True
+106838,TRK,Crystalline Entity,mythic,,8,Artifact Creature - Elemental,True
+106845,TRK,Sickbay,uncommon,,5,Artifact,True
+106765,TRK,"Captain Pike, Fullness of Time",rare,G,3,Legendary Creature - Human Officer Scout,True
+106894,TRK,Plains,basic,W,0,Basic Land - Plains,True
+106819,TRK,"Kira Nerys, Firebrand",rare,RW,3,Legendary Creature - Bajoran Soldier,True
+106641,TRK,"Hoshi Sato, Exolinguist",uncommon,U,5,Legendary Creature - Human Scientist,True
+106773,TRK,Dr. Joseph M'Benga,mythic,G,4,Legendary Creature - Human Doctor,True
+106898,TRK,Swamp,basic,B,0,Basic Land - Swamp,True
+106727,TRK,Exploratory Mission,uncommon,R,4,Enchantment,True
+106730,TRK,Infinite Diversity,mythic,R,9,Sorcery,True
+106606,TRK,"Picard, Leading by Example",uncommon,W,2,Legendary Creature - Human Officer,True
+106700,TRK,Pattern Buffer Preservation,common,B,2,Sorcery,True
+106681,TRK,De-evolve,uncommon,B,2,Enchantment - Aura,True
+106598,TRK,Hologram Janeway,uncommon,W,3,Legendary Artifact Creature - Illusion Officer,True
+106663,TRK,Those Old Scientists,uncommon,U,3,Enchantment - Saga,True
+106639,TRK,Highly Illogical,uncommon,U,2,Instant,True
+106657,TRK,"Seven of Nine, Unassimilated",mythic,U,2,Legendary Artifact Creature - Human Officer,True
+106756,TRK,"Will Riker, First in the Field",rare,R,4,Legendary Creature - Human Officer,True
+106702,TRK,Resistance Is Futile,uncommon,B,2,Sorcery,True
+106658,TRK,Starfleet Spanner Jockey,common,U,2,Creature - Human Artificer,True
+106622,TRK,Vexing Drone,common,W,2,Artifact Creature - Borg,True
+106751,TRK,Tal Shiar Analyst,common,R,3,Creature - Romulan Scientist,True
+106861,TRK,Gaseous Anomaly,uncommon,U,0,Land,True
+106591,TRK,"Dr. McCoy, Surly Surgeon",uncommon,W,4,Legendary Creature - Human Doctor,True
+106668,TRK,"Armus, Skin of Evil",rare,B,7,Legendary Creature - Ooze Horror,True
+106656,TRK,"Scotty, Miracle Worker",mythic,U,3,Legendary Creature - Human Artificer,True
+106615,TRK,Tactical Officer,common,W,2,Creature - Human Officer,True
+106589,TRK,DOT-7 Repair Squad,common,W,4,Artifact Creature - Robot,True
+106579,TRK,Andromedan Automatons,common,W,3,Artifact Creature - Android,True
+106864,TRK,Ni'Var Science Academy,rare,U,0,Land,True
+106777,TRK,Genesis Device,rare,G,3,Legendary Artifact,True
+106848,TRK,Type-2 Phaser,uncommon,,2,Artifact - Equipment,True
+106867,TRK,Q Continuum,rare,G,0,Land,True
+106817,TRK,Hit It!,rare,GR,3,Enchantment,True
+106706,TRK,Storied Veteran,uncommon,B,1,Creature - Klingon Advisor,True
+106882,TRK,Vulcan,common,UW,0,Land - Planet,True
+106596,TRK,Free Borg Revolutionaries,common,W,5,Artifact Creature - Borg Rebel,True
+106627,TRK,Cloistered Telepath,common,U,2,Creature - Talosian Advisor,True
+106651,TRK,"Mr. Spock, Science Officer",mythic,U,4,Legendary Creature - Vulcan Human Scientist,True
+106816,TRK,"Hemmer, Fixing What Is Broken",uncommon,UW,2,Legendary Creature - Aenar Artificer,True
+106620,TRK,"U.S.S. Enterprise-A, Free Spirit",mythic,W,5,Legendary Artifact - Spacecraft,True
+106650,TRK,Melkotian Adjudicator,common,U,3,Creature - Melkotian Advisor,True
+106829,TRK,Seven of Nine,uncommon,BU,4,Legendary Artifact Creature - Human Scientist,True
+106647,TRK,Lt. Cmdr. Geordi La Forge,rare,U,3,Legendary Creature - Human Artificer,True
+106814,TRK,"Gowron, Eager for Battle",rare,BR,4,Legendary Creature - Klingon Warrior,True
+106725,TRK,Encounter the Unknown,rare,R,3,Instant,True
+106872,TRK,Sacred Foundry,rare,RW,0,Land - Mountain Plains,True
+106863,TRK,Hallowed Fountain,rare,UW,0,Land - Plains Island,True
+106881,TRK,The Unicomplex,rare,B,0,Land,True
+106732,TRK,"Khan, Despot by Design",uncommon,R,5,Legendary Creature - Human Rogue,True
+106828,TRK,"Sarek, Federation Ambassador",rare,GUW,4,Legendary Creature - Vulcan Advisor,True
+106614,TRK,"Sulu, Space Swashbuckler",rare,W,2,Legendary Creature - Human Pilot,True
+106869,TRK,Quark's Bar,rare,R,0,Land,True
+106724,TRK,Dominion Infiltration,rare,R,3,Sorcery,True
+106669,TRK,Assault Drone,common,B,4,Artifact Creature - Borg,True
+106695,TRK,"Kai Winn, Faithless Leader",rare,B,2,Legendary Creature - Bajoran Cleric,True
+106686,TRK,"General Chang, Cold Warrior",rare,B,1,Legendary Creature - Klingon Warrior Officer,True
+106685,TRK,"Gabriel Lorca, Mirror Menace",uncommon,B,5,Legendary Creature - Human Rogue Officer,True
+106602,TRK,The Needs of the Many,rare,W,2,Instant,True
+106655,TRK,Rules of Acquisition,uncommon,U,5,Sorcery,True
+106871,TRK,Romulus,common,BU,0,Land - Planet,True
+106715,TRK,"Beckett Mariner, Impetuous Ensign",uncommon,R,2,Legendary Creature - Human Officer,True
+106720,TRK,Captain Michael Burnham,uncommon,R,3,Legendary Creature - Human Officer,True
+106619,TRK,"Una Chin-Riley, Number One",uncommon,W,5,Legendary Creature - Illyrian Officer,True
+106584,TRK,Captain Jean-Luc Picard,mythic,W,3,Legendary Creature - Human Officer,True
+106808,TRK,"Dal R'El, Augment Orphan",uncommon,GR,3,Legendary Creature - Human Mutant Rogue,True
+106682,TRK,Eject the Warp Core,common,B,2,Instant,True
+106796,TRK,Temporal Conqueror,common,G,3,Creature - Na'kuhl Warrior,True
+106823,TRK,"Lore, Positronic Provocateur",uncommon,BU,3,Legendary Artifact Creature - Android Rogue,True
+106703,TRK,Rogue Artificial Intelligence,common,B,6,Artifact Creature - Construct,True
+106733,TRK,"La'An Noonien-Singh, Security",uncommon,R,4,Legendary Creature - Human Soldier,True
+106883,TRK,Watery Grave,rare,BU,0,Land - Island Swamp,True
+106862,TRK,Godless Shrine,rare,BW,0,Land - Plains Swamp,True
+106677,TRK,Commander Raffi Musiker,uncommon,B,3,Legendary Creature - Human Officer,True
+106673,TRK,Blastoneuron,uncommon,B,4,Creature - Jellyfish Leech,True
+106590,TRK,Dr. Beverly Crusher,mythic,W,3,Legendary Creature - Human Doctor,True
+106781,TRK,"Jadzia Dax, Living Legacy",mythic,G,2,Legendary Creature - Trill Scientist,True
+106726,TRK,"Erica Ortegas, Plucky Pilot",uncommon,R,4,Legendary Creature - Human Pilot,True
+106586,TRK,Command Subadjunct,uncommon,W,1,Artifact Creature - Borg,True
+106793,TRK,Support Mission,uncommon,G,3,Enchantment,True
+106875,TRK,Steam Vents,rare,RU,0,Land - Island Mountain,True
+106691,TRK,"He's Dead, Jim",common,B,4,Instant,True
+106788,TRK,"Rok-Tahk, Budding Scientist",mythic,G,6,Legendary Creature - Brikar Scientist,True
+106604,TRK,Peace in Our Time,rare,W,4,Enchantment,True
+106661,TRK,Suus Mahna Practitioner,common,U,3,Creature - Vulcan Officer,True
+106723,TRK,Dahar Master,common,R,4,Creature - Klingon Warrior,True
+106608,TRK,Pure Energy,common,W,2,Sorcery,True
+106753,TRK,"Tasha Yar, Out of Time",rare,R,2,Legendary Creature - Human Officer,True
+106844,TRK,Replicator,rare,,2,Artifact,True
+106744,TRK,Ravenous Cosmozoan,uncommon,R,6,Creature - Fish,True
+106665,TRK,Vulcan Mind-Meld,uncommon,U,1,Sorcery,True
+106667,TRK,"Zefram Cochrane, Warp Pioneer",uncommon,U,3,Legendary Creature - Human Pilot,True
+106847,TRK,Tricorder,common,,1,Artifact - Equipment,True
+106764,TRK,Captain Kathryn Janeway,mythic,G,4,Legendary Creature - Human Officer,True
+106858,TRK,"Earth, Sector 001",common,GU,0,Land - Planet,True
+106866,TRK,Overgrown Tomb,rare,BG,0,Land - Swamp Forest,True
+106603,TRK,Oberth-Class Starship,common,W,2,Artifact - Spacecraft,True
+106873,TRK,Spatial Anomaly,uncommon,R,0,Land,True
+106689,TRK,Grand Nagus Zek,rare,B,3,Legendary Creature - Ferengi Noble,True
+106799,TRK,"U.S.S. Voyager, Lone Wanderer",uncommon,G,4,Legendary Artifact - Spacecraft,True
+106592,TRK,Emergency Medical Hologram,common,W,1,Artifact Creature - Illusion Doctor,True
+106865,TRK,Orion,common,GR,0,Land - Planet,True
+106705,TRK,"Sela, Tal Shiar Paradox",rare,B,4,Legendary Creature - Romulan Human Rogue,True
+106611,TRK,Set Phasers to . . .,common,W,1,Instant,True
+106839,TRK,Cybernetic Specialist,common,,2,Artifact Creature - Human Scientist,True
+106643,TRK,Interstellar Effigy,common,U,5,Artifact Creature - Construct,True
+106735,TRK,Munitions Enthusiast,uncommon,R,2,Creature - Klingon Warrior,True
+106830,TRK,"Spock, Always Your Friend",uncommon,RU,2,Legendary Creature - Vulcan Human Scientist,True
+106807,TRK,Constable Odo,uncommon,UW,5,Legendary Creature - Shapeshifter Detective,True
+106710,TRK,Tenacious Drone,common,B,2,Artifact Creature - Borg,True
+106628,TRK,Consider the Prime Directive,common,U,3,Instant,True
+106618,TRK,Troubling Tribbles,rare,W,3,Creature - Tribble,True
+106809,TRK,"Daniels, Temporal Agent",uncommon,BG,4,Legendary Creature - Human Advisor,True
+106880,TRK,Unexplored Territory,common,,0,Land,True
+106671,TRK,Bat'leth,uncommon,B,3,Artifact - Equipment,True
+106748,TRK,Savvy Profiteer,common,R,2,Creature - Ferengi Rogue,True
+106621,TRK,"U.S.S. Excelsior, Cutting Edge",uncommon,W,4,Legendary Artifact - Spacecraft,True
+106696,TRK,"Khan, Vengeful Heart",mythic,B,4,Legendary Creature - Human Warrior,True
+106856,TRK,Breeding Pool,rare,GU,0,Land - Forest Island,True
+106636,TRK,Federation Probe,common,U,1,Artifact Creature - Construct,True
+106741,TRK,Plasma Cascade,common,R,3,Instant,True
+106790,TRK,Saurian Explorer,common,G,4,Creature - Dinosaur Scout,True
+106852,TRK,Andoria,common,RU,0,Land - Planet,True
+106860,TRK,Ferenginar,common,BG,0,Land - Planet,True
+106707,TRK,Stray from History,common,B,3,Sorcery,True
+106722,TRK,D-7 Battle Cruiser,rare,R,2,Artifact - Spacecraft,True
+106804,TRK,Borg Cube,mythic,BW,7,Artifact - Spacecraft,True
+106648,TRK,Make It So,common,U,4,Sorcery,True
+106594,TRK,Federation Field Medic,common,W,4,Creature - Human Doctor,True
+106843,TRK,Isolinear Processor,uncommon,,2,Artifact,True
+106802,TRK,Xindi Surveyors,common,G,3,Creature - Xindi Scientist,True
+106646,TRK,Lieutenant Commander Data,mythic,U,3,Legendary Artifact Creature - Android Scientist,True
+106784,TRK,Moopsy,common,G,1,Creature - Beast,True
+106876,TRK,Stomping Ground,rare,GR,0,Land - Mountain Forest,True
+106738,TRK,Perils of the Past,common,R,2,Instant,True
+106749,TRK,Silicate Surveyor,common,R,5,Creature - Tholian Scout,True
+106762,TRK,Branching Timeline,rare,G,8,Sorcery,True
+106780,TRK,"I'm a Doctor, Not a . . .",common,G,1,Instant,True
+106846,TRK,"Tea, Earl Grey, Hot",common,,2,Artifact - Food,True
+106597,TRK,Ghost of Illyria,uncommon,W,4,Creature - Elemental Spirit,True
+106697,TRK,Obsidian Order Operative,common,B,4,Creature - Cardassian Officer Spy,True
+106601,TRK,"Miles O'Brien, Transporter Ops",rare,W,3,Legendary Creature - Human Artificer,True
+106719,TRK,Captain James T. Kirk,mythic,R,3,Legendary Creature - Human Officer,True
+106637,TRK,Guidance Failure,common,U,4,Instant,True
+106675,TRK,Collation Trimatrix,rare,B,1,Artifact Creature - Borg,True
+106752,TRK,Targ Wrangler,uncommon,R,3,Creature - Klingon Warrior,True
+106708,TRK,Tal Shiar Operative,common,B,2,Creature - Romulan Officer Spy,True
+106616,TRK,Test of Conviction,uncommon,W,2,Sorcery,True
+106672,TRK,Battle-Scarred Survivalist,common,B,2,Creature - Klingon Scout,True
+106711,TRK,Test of Loyalty,uncommon,B,1,Sorcery,True
+106729,TRK,Horta,common,R,6,Creature - Elemental,True
+106757,TRK,"Worf, Intelligence Contractor",rare,R,3,Legendary Creature - Klingon Warrior Spy,True
+106617,TRK,There's Coffee in that Nebula,uncommon,W,2,Sorcery,True
+106857,TRK,Cardassia Prime,common,BW,0,Land - Planet,True
+106634,TRK,Ensign Pavel Chekov,uncommon,U,4,Legendary Creature - Human Pilot,True
+106638,TRK,"Gwyndala, the Progeny",rare,U,2,Legendary Creature - Vau-N'Akat Advisor,True
+106694,TRK,In the Pale Moonlight,uncommon,B,5,Enchantment - Saga,True
+106645,TRK,Kobayashi Maru Scenario,mythic,U,3,Enchantment,True
+106718,TRK,Cantankerous Captain,common,R,3,Creature - Tellarite Officer,True
+106740,TRK,Planetary Patrol,common,R,2,Creature - Scout,True
+106662,TRK,Test of Priorities,uncommon,U,2,Instant,True
+106642,TRK,Humpback Whales,common,U,6,Creature - Whale,True
+106813,TRK,"D'Vana Tendi, Optimistic Ensign",uncommon,GU,3,Legendary Creature - Orion Scientist,True
+106716,TRK,Boarding Action,common,R,2,Sorcery,True
+106610,TRK,"Saavik, Stoic Student",uncommon,W,5,Legendary Creature - Vulcan Advisor,True
+106747,TRK,"Sarcophagus, Ship of the Dead",uncommon,R,3,Legendary Artifact - Spacecraft,True
+106624,TRK,The Caretaker,rare,U,6,Legendary Creature - Elemental,True
+106713,TRK,Vengeance Mission,uncommon,B,3,Enchantment,True
+106709,TRK,Tell Me What You See,uncommon,B,2,Enchantment,True
+106712,TRK,"U.S.S. Reliant, From Hell's Heart",rare,B,4,Legendary Artifact - Spacecraft,True
+106746,TRK,Red Alert!,uncommon,R,3,Instant,True
+106652,TRK,"Nyota Uhura, Communications",rare,U,3,Legendary Creature - Human Officer,True
+106688,TRK,A Good Day to Die,common,B,1,Instant,True
+106595,TRK,Federation Resupply,rare,W,2,Sorcery,True
+106612,TRK,Shields Up!,common,W,2,Instant,True
+106605,TRK,Pet Sehlat,common,W,3,Creature - Bear,True
+106794,TRK,"Sylvia Tilly, Joy of Discovery",uncommon,G,3,Legendary Creature - Human Scientist Artificer,True
+106737,TRK,Pah-Wraith,rare,R,7,Creature - Wraith,True
+106670,TRK,Automated Warfare System,common,B,3,Artifact Creature - Construct,True
+106679,TRK,Death Is Irrelevant,mythic,B,8,Enchantment,True
+106767,TRK,Common Goal,common,G,2,Sorcery,True
+106877,TRK,Subspace Anomaly,uncommon,W,0,Land,True
+106659,TRK,Subcommander T'Pol,rare,U,3,Legendary Creature - Vulcan Scientist,True
+106680,TRK,The Destruction of Praxis,rare,B,5,Sorcery,True
+106736,TRK,The Naked Time,uncommon,R,2,Enchantment - Saga,True
+106836,TRK,Class-F Shuttlecraft,common,,3,Artifact - Spacecraft,True
+106644,TRK,"Jett Reno, Problem Solver",uncommon,U,2,Legendary Creature - Human Artificer,True
+106870,TRK,Risa,common,GW,0,Land - Planet,True
+106578,TRK,"70,000 Light-Years from Home",uncommon,W,2,Sorcery,True
+106801,TRK,Xenobotanist,common,G,2,Creature - Vulcan Scientist,True
+106693,TRK,Impossible Choice,uncommon,B,3,Instant,True
+106842,TRK,The Holodeck,rare,,7,Legendary Artifact,True
+106960,SDS,"Shizo, Death's Storehouse",rare,B,0,Legendary Land,True
+106953,SDS,Riku of Many Paths,rare,GRU,3,Legendary Creature - Human Wizard,True
+106933,SDS,"Kenrith, the Returned King",mythic,BGRUW,5,Legendary Creature - Human Noble,True
+106943,SDS,"Loot, Exuberant Explorer",rare,G,3,Legendary Creature - Beast Noble,True
+106944,SDS,"Rishkar, Peema Renegade",rare,G,3,Legendary Creature - Elf Druid,True
+106934,SDS,"Sisay, Weatherlight Captain",rare,BGRUW,3,Legendary Creature - Human Soldier,True
+106937,SDS,Arcum Dagsson,mythic,U,4,Legendary Creature - Human Artificer,True
+106950,SDS,Ertai Resurrected,rare,BU,4,Legendary Creature - Phyrexian Human Wizard,True
+106955,SDS,"Stella Lee, Wild Card",mythic,RU,3,Legendary Creature - Human Rogue,True
+106942,SDS,"Torbran, Thane of Red Fell",rare,R,4,Legendary Creature - Dwarf Noble,True
+106941,SDS,"Sheoldred, the Apocalypse",mythic,B,4,Legendary Creature - Phyrexian Praetor,True
+106952,SDS,Captain Sisay,rare,GW,4,Legendary Creature - Human Soldier,True
+106954,SDS,"Prosper, Tome-Bound",mythic,BR,4,Legendary Creature - Tiefling Warlock,True
+106959,SDS,Phyrexian Tower,rare,B,0,Legendary Land,True
+106932,SDS,Flare of Fortitude,rare,W,4,Instant,True
+106951,SDS,"Jhoira, Weatherlight Captain",mythic,RU,4,Legendary Creature - Human Artificer,True
+106936,SDS,Empress Galina,rare,U,5,Legendary Creature - Merfolk Noble,True
+106939,SDS,Decree of Pain,rare,B,8,Sorcery,True
+106957,SDS,"Minamo, School at Water's Edge",rare,U,0,Legendary Land,True
+106940,SDS,"Drivnod, Carnage Dominus",mythic,B,5,Legendary Creature - Phyrexian Horror,True
+106945,SDS,"Bristly Bill, Spine Sower",mythic,G,2,Legendary Creature - Plant Druid,True
+106956,SDS,"Mogis, God of Slaughter",mythic,BR,4,Legendary Enchantment Creature - God,True
+106949,SDS,"Isshin, Two Heavens as One",rare,BRW,3,Legendary Creature - Human Samurai,True
+106938,SDS,Bruvac the Grandiloquent,mythic,U,3,Legendary Creature - Human Advisor,True
+106946,SDS,Sen Triplets,mythic,BUW,5,Legendary Artifact Creature - Human Wizard,True
+106958,SDS,Talon Gates of Madara,rare,,0,Land - Gate,True
+106931,SDS,"Mikaeus, the Lunarch",mythic,W,1,Legendary Creature - Human Cleric,True
+106947,SDS,"Tatyova, Benthic Druid",uncommon,GU,5,Legendary Creature - Merfolk Druid,True
+106948,SDS,Hull Breach,common,GR,2,Sorcery,True
+106935,SDS,"Thada Adel, Acquisitor",rare,U,3,Legendary Creature - Merfolk Rogue,True
+106904,TTRK,Human,token,,0,Creature - Human,False
+106905,TTRK,Romulan,token,,0,Creature - Romulan,False
+106906,TTRK,Klingon Warrior,token,,0,Creature - Klingon Warrior,False
+106907,TTRK,Klingon Warrior,token,,0,Creature - Klingon Warrior,False
+106908,TTRK,Klingon Warrior,token,,0,Creature - Klingon Warrior,False
+106909,TTRK,Officer,token,,0,Creature - Officer,False
+106910,TTRK,Officer,token,,0,Creature - Officer,False
+106911,TTRK,Officer,token,,0,Creature - Officer,False
+106912,TTRK,Officer,token,,0,Creature - Officer,False
+106913,TTRK,Officer,token,,0,Creature - Officer,False
+106914,TTRK,Officer,token,,0,Creature - Officer,False
+106915,TTRK,Officer,token,,0,Creature - Officer,False
+106916,TTRK,Officer,token,,0,Creature - Officer,False
+106917,TTRK,Officer,token,,0,Creature - Officer,False
+106918,TTRK,Officer,token,,0,Creature - Officer,False
+106919,TTRK,Murf,token,,0,Legendary Creature - Ooze Slug,False
+106920,TTRK,Porthos,token,,0,Legendary Creature - Dog,False
+106921,TTRK,Worm,token,,0,Creature - Worm,False
+106922,TTRK,Borg,token,,0,Artifact Creature - Borg,False
+106923,TTRK,Borg,token,,0,Artifact Creature - Borg,False
+106924,TTRK,Clue,token,,0,Artifact - Clue,False
+106925,TTRK,Clue,token,,0,Artifact - Clue,False
+106926,TTRK,Food,token,,0,Artifact - Food,False
+106927,TTRK,Illusion,token,,0,Artifact Creature - Illusion,False
+106928,TTRK,Neuroflux Heirloom,token,,0,Artifact - Equipment,False
+106929,TTRK,Treasure,token,,0,Artifact - Treasure,False
+106930,TTRK,New Planet,token,,0,Land - Planet,False
+106890,TRK,Island,basic,U,0,Basic Land - Island,True
+106887,TRK,Mountain,basic,R,0,Basic Land - Mountain,True
+106899,TRK,Swamp,basic,B,0,Basic Land - Swamp,True
+106884,TRK,Plains,basic,W,0,Basic Land - Plains,True
+106895,TRK,Plains,basic,W,0,Basic Land - Plains,True
+106903,TRK,Forest,basic,G,0,Basic Land - Forest,True
+106893,TRK,Forest,basic,G,0,Basic Land - Forest,True
+106897,TRK,Island,basic,U,0,Basic Land - Island,True
+106901,TRK,Mountain,basic,R,0,Basic Land - Mountain,True
+106891,TRK,Swamp,basic,B,0,Basic Land - Swamp,True
+106889,TRK,Plains,basic,W,0,Basic Land - Plains,True
+106888,TRK,Forest,basic,G,0,Basic Land - Forest,True
+106892,TRK,Mountain,basic,R,0,Basic Land - Mountain,True
+106886,TRK,Swamp,basic,B,0,Basic Land - Swamp,True
+106885,TRK,Island,basic,U,0,Basic Land - Island,True
+107534,TRK,Federation Outpost,rare,W,0,Land,False
+107535,TRK,Ni'Var Science Academy,rare,U,0,Land,False
+107536,TRK,Q Continuum,rare,G,0,Land,False
+107537,TRK,Quark's Bar,rare,R,0,Land,False
+107538,TRK,Starfleet Academy,mythic,,0,Legendary Land,False
+107539,TRK,The Unicomplex,rare,B,0,Land,False
+107540,TRK,Resistance Is Futile,uncommon,B,2,Sorcery,False
+107541,TRK,Test of Courage,uncommon,G,1,Instant,False
+107542,TRK,Captain Kathryn Janeway,mythic,G,4,Legendary Creature - Human Officer,False
+107543,TRK,Command Subadjunct,uncommon,W,1,Artifact Creature - Borg,False
+107544,TRK,Conquest Mission,uncommon,W,3,Enchantment,False
+107545,TRK,Seven of Nine,uncommon,BU,4,Legendary Artifact Creature - Human Scientist,False
+107546,TRK,Captain Benjamin Sisko,rare,BGRUW,2,Legendary Creature - Human Officer,False
+107547,TRK,Dominion Saboteur,uncommon,U,5,Creature - Shapeshifter,False
+107548,TRK,The Holodeck,rare,,7,Legendary Artifact,False
+107549,TRK,"Quark, Humble Proprietor",mythic,R,3,Legendary Creature - Ferengi Rogue,False
+107550,TRK,Constable Odo,uncommon,UW,5,Legendary Creature - Shapeshifter Detective,False
+107551,TRK,Dominion Infiltration,rare,R,3,Sorcery,False
+107552,TRK,Quark's Bar,rare,R,0,Land,False
+107553,TRK,"Nog, Ambitious Cadet",rare,BG,2,Legendary Creature - Ferengi Rogue,False
+107554,TRK,"Jadzia Dax, Living Legacy",mythic,G,2,Legendary Creature - Trill Scientist,False
+107555,TRK,"Mr. Spock, Science Officer",mythic,U,4,Legendary Creature - Vulcan Human Scientist,False
+107556,TRK,Mirror Universe Intrusion,rare,BU,3,Sorcery,False
+107557,TRK,"Kirk, Commanding Officer",uncommon,RW,3,Legendary Creature - Human Officer,False
+107558,TRK,"Sulu, Space Swashbuckler",rare,W,2,Legendary Creature - Human Pilot,False
+107559,TRK,Transporter Malfunction,uncommon,R,2,Sorcery,False
+107560,TRK,"Nyota Uhura, Communications",rare,U,3,Legendary Creature - Human Officer,False
+107561,TRK,Lieutenant Commander Data,mythic,U,3,Legendary Artifact Creature - Android Scientist,False
+107562,TRK,"Locutus, the One Who Speaks",uncommon,BW,2,Legendary Artifact Creature - Borg,False
+107563,TRK,Infinite Diversity,mythic,R,9,Sorcery,False
+107564,TRK,Death Is Irrelevant,mythic,B,8,Enchantment,False
+109149,TRK,Captain Jean-Luc Picard,mythic,W,3,Legendary Creature - Human Officer,False
+109150,TRK,Command Subadjunct,uncommon,W,1,Artifact Creature - Borg,False
+109151,TRK,"Deanna Troi, Psychic Counsel",rare,W,2,Legendary Creature - Betazoid Human Advisor,False
+109152,TRK,Dr. Beverly Crusher,mythic,W,3,Legendary Creature - Human Doctor,False
+109153,TRK,Peace in Our Time,rare,W,4,Enchantment,False
+109154,TRK,Primary Unimatrix Adjunct,rare,W,4,Artifact Creature - Borg,False
+109155,TRK,There's Coffee in that Nebula,uncommon,W,2,Sorcery,False
+109156,TRK,Deep Space Scan,rare,U,6,Sorcery,False
+109157,TRK,Lieutenant Commander Data,mythic,U,3,Legendary Artifact Creature - Android Scientist,False
+109158,TRK,Lt. Cmdr. Geordi La Forge,rare,U,3,Legendary Creature - Human Artificer,False
+109159,TRK,"Seven of Nine, Unassimilated",mythic,U,2,Legendary Artifact Creature - Human Officer,False
+109160,TRK,"Wesley Crusher, Starfleet Cadet",rare,U,4,Legendary Creature - Human Officer,False
+109161,TRK,Death Is Irrelevant,mythic,B,8,Enchantment,False
+109162,TRK,Organic Avulsion Unit,uncommon,B,3,Artifact Creature - Borg,False
+109163,TRK,Overflow Submatrix,rare,B,3,Artifact Creature - Borg,False
+109164,TRK,Resistance Is Futile,uncommon,B,2,Sorcery,False
+109165,TRK,"Sela, Tal Shiar Paradox",rare,B,4,Legendary Creature - Romulan Human Rogue,False
+109166,TRK,Dominion Infiltration,rare,R,3,Sorcery,False
+109167,TRK,Encounter the Unknown,rare,R,3,Instant,False
+109168,TRK,Infinite Diversity,mythic,R,9,Sorcery,False
+109169,TRK,"Q, Stacking the Deck",mythic,R,4,Legendary Creature - Q,False
+109170,TRK,"Tasha Yar, Out of Time",rare,R,2,Legendary Creature - Human Officer,False
+109171,TRK,"Will Riker, First in the Field",rare,R,4,Legendary Creature - Human Officer,False
+109172,TRK,Captain Kathryn Janeway,mythic,G,4,Legendary Creature - Human Officer,False
+109173,TRK,Warp Speed,uncommon,GU,3,Enchantment,False
+109174,TRK,"Dathon, His Heart Open",rare,GRU,3,Legendary Creature - Tamarian Officer,False
+109175,TRK,"Locutus, the One Who Speaks",uncommon,BW,2,Legendary Artifact Creature - Borg,False
+109176,TRK,"Worf, Honor-Bound Warrior",uncommon,RW,2,Legendary Creature - Klingon Warrior Officer,False
+109177,TRK,Replicator,rare,,2,Artifact,False
+109178,TRK,"Dr. McCoy, Surly Surgeon",uncommon,W,4,Legendary Creature - Human Doctor,False
+109179,TRK,Excalbian Gamemaster,mythic,W,6,Creature - Excalbian,False
+109180,TRK,Federation Resupply,rare,W,2,Sorcery,False
+109181,TRK,The Needs of the Many,rare,W,2,Instant,False
+109182,TRK,"Saavik, Stoic Student",uncommon,W,5,Legendary Creature - Vulcan Advisor,False
+109183,TRK,"Sulu, Space Swashbuckler",rare,W,2,Legendary Creature - Human Pilot,False
+109184,TRK,Troubling Tribbles,rare,W,3,Creature - Tribble,False
+109185,TRK,Ensign Pavel Chekov,uncommon,U,4,Legendary Creature - Human Pilot,False
+109186,TRK,Kobayashi Maru Scenario,mythic,U,3,Enchantment,False
+109187,TRK,"Mr. Spock, Science Officer",mythic,U,4,Legendary Creature - Vulcan Human Scientist,False
+109188,TRK,"Nyota Uhura, Communications",rare,U,3,Legendary Creature - Human Officer,False
+109189,TRK,"Scotty, Miracle Worker",mythic,U,3,Legendary Creature - Human Artificer,False
+109190,TRK,The Destruction of Praxis,rare,B,5,Sorcery,False
+109191,TRK,"General Chang, Cold Warrior",rare,B,1,Legendary Creature - Klingon Warrior Officer,False
+109192,TRK,"Khan, Vengeful Heart",mythic,B,4,Legendary Creature - Human Warrior,False
+109193,TRK,Salt Vampire,rare,B,2,Creature - Vampire Shapeshifter,False
+109194,TRK,Captain James T. Kirk,mythic,R,3,Legendary Creature - Human Officer,False
+109195,TRK,"Khan, Despot by Design",uncommon,R,5,Legendary Creature - Human Rogue,False
+109196,TRK,"David and Carol Marcus, Creators",uncommon,G,3,Legendary Creature - Human Scientist,False
+109197,TRK,"Dr. Leonard ""Bones"" McCoy",rare,G,3,Legendary Creature - Human Doctor,False
+109198,TRK,Genesis Device,rare,G,3,Legendary Artifact,False
+109199,TRK,Live Long and Prosper,rare,UW,7,Sorcery,False
+109200,TRK,Mirror Universe Intrusion,rare,BU,3,Sorcery,False
+109201,TRK,"Sarek, Federation Ambassador",rare,GUW,4,Legendary Creature - Vulcan Advisor,False
+109429,TRK,Hallowed Fountain,rare,UW,0,Land - Plains Island,False
+109430,TRK,Watery Grave,rare,BU,0,Land - Island Swamp,False
+109431,TRK,Blood Crypt,rare,BR,0,Land - Swamp Mountain,False
+109432,TRK,Stomping Ground,rare,GR,0,Land - Mountain Forest,False
+109433,TRK,Temple Garden,rare,GW,0,Land - Forest Plains,False
+109434,TRK,Godless Shrine,rare,BW,0,Land - Plains Swamp,False
+109435,TRK,Steam Vents,rare,RU,0,Land - Island Mountain,False
+109436,TRK,Overgrown Tomb,rare,BG,0,Land - Swamp Forest,False
+109437,TRK,Sacred Foundry,rare,RW,0,Land - Mountain Plains,False
+109438,TRK,Breeding Pool,rare,GU,0,Land - Forest Island,False
